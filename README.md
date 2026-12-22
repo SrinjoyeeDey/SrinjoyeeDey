@@ -36,19 +36,23 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT: Compact ASCII bunny gripping the top border of ONE continuous introduction box -->
+      <!-- LEFT: Compact 888-style ASCII bunny physically holding ONE continuous introduction box -->
       <td valign="middle" width="66%">
-<pre>                     __     __
-                    /  \   /  \
-                    |  |   |  |
-                    \  \___/  /
-                    /         \
-                   |   •   •   |
-                   |    \Y/    |
-+-----------------(ooo)-----(ooo)--------------------+
-|                                                    |
-|  Hi! I'm Srinjoyee Dey                             |
-|  Software developer, builder and problem solver.   |
+<pre>                                 d88b
+                       _         8888
+                 (88\ 8' d88)    Y88P
+           _,d8888~8 ~8 8~_  888_888
+    ,8888888888888888888'     `~Y88'
+    `~888888~~~~  88             88
+                  88  d8b   d8b  88
+                 ,88  Y8P   Y8P  88,
+                d8P'     (88)    `Y8b  ad88b
+                88       ^~~^      88 d8Y~"8
+___________,d888ba8=,._________.,=88~d8___88__________
+|~~~~~~~~~~~88P~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
+|           88     88  Hi! I'm Srinjoyee Dey         |
+|           88ba,,d8P  Software developer, builder   |
+|            "88888"   and problem solver.           |
 |                                                    |
 |  CS student | Open source | AI &amp; Machine Learning  |
 |                                                    |
@@ -70,7 +74,7 @@
         <img
           src="assets/srinjoyee-pixel-avatar.gif"
           alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="215"
+          width="220"
         />
         <br>
         <sub><code>AVATAR.EXE</code></sub>
