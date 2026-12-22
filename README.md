@@ -69,7 +69,7 @@
 <a id="about"></a>
 
 <p align="center">
-  <img src="assets/about-browser-card.png" alt="About Srinjoyee Dey — srinjoyee.tech" width="100%" />
+  <img src="assets/about-browser-card-v2.png" alt="About Srinjoyee Dey — srinjoyee.tech" width="100%" />
 </p>
 
 <br>
