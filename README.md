@@ -5,7 +5,7 @@
   <img src="assets/srinzz-banner.jpg" alt="SRINZZ — Srinjoyee Dey" width="100%" />
 </p>
 
-<p>
+<p align="center">
   Computer Science student, software developer, and builder turning ideas into clean, thoughtful software. Currently building <b>1Box</b>, exploring AI &amp; Machine Learning, and contributing to open source.
 </p>
 
@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/Field-Computer_Science-F2D34F?style=flat-square&labelColor=090909" alt="Field: Computer Science" />
 </p>
 
-<table width="100%">
+<table align="center" width="100%">
   <thead>
     <tr>
       <th align="left"><code>■ &nbsp;SRINJOYEE.EXE</code></th>
@@ -29,11 +29,11 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT: Centered yellow-tinted ASCII bunny gripping the top border of ONE continuous introduction box -->
-      <td align="center" valign="middle" width="64%">
+      <!-- LEFT: Full-cell centered yellow-tinted ASCII bunny gripping the intro box -->
+      <td align="center" valign="middle" width="66%">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/bunny-intro-dark.svg">
-          <img src="assets/bunny-intro-light.svg" alt="Hi! I'm Srinjoyee Dey — ASCII bunny holding intro box" width="510">
+          <img src="assets/bunny-intro-light.svg" alt="Hi! I'm Srinjoyee Dey — ASCII bunny holding intro box" width="100%">
         </picture>
         <p align="center">
           <a href="#about"><code>[About]</code></a>
@@ -43,12 +43,12 @@
           <a href="#contact"><code>[Contact]</code></a>
         </p>
       </td>
-      <!-- RIGHT: Centered enlarged 2D pixel-art character with matching balanced margins -->
-      <td align="center" valign="middle" width="36%">
+      <!-- RIGHT: Centered enlarged 2D pixel-art character filling its side evenly -->
+      <td align="center" valign="middle" width="34%">
         <img
           src="assets/srinjoyee-pixel-avatar.gif"
           alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="215"
+          width="230"
         />
         <br>
         <sub><code>AVATAR.EXE</code></sub>
@@ -71,7 +71,7 @@
 <!-- Two-Column Live GitHub Dashboard: Tech Stack (left) | Live GitHub Stats (right) -->
 <a id="tech-stack"></a>
 
-<table width="100%">
+<table align="center" width="100%">
   <thead>
     <tr>
       <th width="56%" align="left"><code>■ &nbsp;TECH_STACK.CFG</code></th>
@@ -185,7 +185,7 @@
 <br>
 
 <!-- Native Tablet-Style Developer Profile Section -->
-<table width="100%">
+<table align="center" width="100%">
   <thead>
     <tr>
       <th align="left" colspan="2">
