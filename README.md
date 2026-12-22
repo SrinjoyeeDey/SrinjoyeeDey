@@ -266,6 +266,19 @@
 >
 > What you see here is built with practice, curiosity, and persistence.
 
+<br>
+
+<!-- 3x2 Sculpted Mechanical Keycaps (COMMIT · PUSH · PRAY · REPEAT · PANIC · ♥) -->
+<p align="center">
+  <a href="https://github.com/SrinjoyeeDey/SrinjoyeeDey/commits"><img src="assets/keycaps/commit.svg" alt="COMMIT" width="104" height="104" /></a>
+  <a href="https://github.com/SrinjoyeeDey?tab=repositories"><img src="assets/keycaps/push.svg" alt="PUSH" width="104" height="104" /></a>
+  <a href="#achievements"><img src="assets/keycaps/pray.svg" alt="PRAY" width="104" height="104" /></a>
+  <br>
+  <a href="#projects"><img src="assets/keycaps/repeat.svg" alt="REPEAT" width="104" height="104" /></a>
+  <a href="#tech-stack"><img src="assets/keycaps/panic.svg" alt="PANIC" width="104" height="104" /></a>
+  <a href="#contact"><img src="assets/keycaps/heart.svg" alt="♥" width="104" height="104" /></a>
+</p>
+
 <p align="center">
   <sub><code>© SRINJOYEE.EXE — less content. more personality.</code></sub>
 </p>
