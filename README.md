@@ -53,81 +53,81 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="46%" align="left"><code>■ &nbsp;TECH_STACK.CFG</code></th>
-      <th width="54%" align="left"><code>■ &nbsp;LIVE_STATS.SYS</code></th>
+      <th width="56%" align="left"><code>■ &nbsp;TECH_STACK.CFG</code></th>
+      <th width="44%" align="left"><code>■ &nbsp;LIVE_STATS.SYS</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT COLUMN: Full-space 4x4 grid of bigger theme-aware SVG tech icons -->
+      <!-- LEFT COLUMN: Edge-to-edge 4x4 square grid of 84x84 theme-aware SVG tech icons -->
       <td align="center" valign="middle">
         <p>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg">
-            <img src="assets/icons/python-light.svg" alt="Python" title="Python" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/python-light.svg" alt="Python" title="Python" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg">
-            <img src="assets/icons/java-light.svg" alt="Java" title="Java" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/java-light.svg" alt="Java" title="Java" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg">
-            <img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/html5-dark.svg">
-            <img src="assets/icons/html5-light.svg" alt="HTML5" title="HTML5" width="68" height="68">
+            <img src="assets/icons/html5-light.svg" alt="HTML5" title="HTML5" width="84" height="84">
           </picture>
-          <br><br>
+          <br>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/css3-dark.svg">
-            <img src="assets/icons/css3-light.svg" alt="CSS3" title="CSS3" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/css3-light.svg" alt="CSS3" title="CSS3" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/bootstrap-dark.svg">
-            <img src="assets/icons/bootstrap-light.svg" alt="Bootstrap" title="Bootstrap" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/bootstrap-light.svg" alt="Bootstrap" title="Bootstrap" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwindcss-dark.svg">
-            <img src="assets/icons/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg">
-            <img src="assets/icons/react-light.svg" alt="React" title="React" width="68" height="68">
+            <img src="assets/icons/react-light.svg" alt="React" title="React" width="84" height="84">
           </picture>
-          <br><br>
+          <br>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg">
-            <img src="assets/icons/nextjs-light.svg" alt="Next.js" title="Next.js" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/nextjs-light.svg" alt="Next.js" title="Next.js" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg">
-            <img src="assets/icons/nodejs-light.svg" alt="Node.js" title="Node.js" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/nodejs-light.svg" alt="Node.js" title="Node.js" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/express-dark.svg">
-            <img src="assets/icons/express-light.svg" alt="Express" title="Express" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/express-light.svg" alt="Express" title="Express" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg">
-            <img src="assets/icons/mongodb-light.svg" alt="MongoDB" title="MongoDB" width="68" height="68">
+            <img src="assets/icons/mongodb-light.svg" alt="MongoDB" title="MongoDB" width="84" height="84">
           </picture>
-          <br><br>
+          <br>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg">
-            <img src="assets/icons/git-light.svg" alt="Git" title="Git" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/git-light.svg" alt="Git" title="Git" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg">
-            <img src="assets/icons/github-light.svg" alt="GitHub" title="GitHub" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/github-light.svg" alt="GitHub" title="GitHub" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/postman-dark.svg">
-            <img src="assets/icons/postman-light.svg" alt="Postman" title="Postman" width="68" height="68">
-          </picture>&nbsp;&nbsp;
+            <img src="assets/icons/postman-light.svg" alt="Postman" title="Postman" width="84" height="84">
+          </picture>
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/icons/vscode-dark.svg">
-            <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="68" height="68">
+            <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="84" height="84">
           </picture>
         </p>
       </td>
@@ -135,14 +135,14 @@
       <td align="center" valign="middle">
         <p>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SrinjoyeeDey&show_icons=true&hide=issues,contribs&hide_border=true&hide_rank=true&bg_color=141414&title_color=F2D34F&icon_color=F2D34F&text_color=F5F5F0&card_width=360">
-            <img src="https://github-readme-stats.vercel.app/api?username=SrinjoyeeDey&show_icons=true&hide=issues,contribs&hide_border=true&hide_rank=true&bg_color=FFFFFF&title_color=181818&icon_color=9E7B00&text_color=24292F&card_width=360" alt="SrinjoyeeDey live GitHub stats — stars, commits, pull requests" width="360">
+            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SrinjoyeeDey&show_icons=true&hide=issues,contribs&hide_border=true&hide_rank=true&bg_color=141414&title_color=F2D34F&icon_color=F2D34F&text_color=F5F5F0&card_width=320">
+            <img src="https://github-readme-stats.vercel.app/api?username=SrinjoyeeDey&show_icons=true&hide=issues,contribs&hide_border=true&hide_rank=true&bg_color=FFFFFF&title_color=181818&icon_color=9E7B00&text_color=24292F&card_width=320" alt="SrinjoyeeDey live GitHub stats — stars, commits, pull requests" width="320">
           </picture>
         </p>
         <p>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SrinjoyeeDey&hide_border=true&background=141414&ring=F2D34F&fire=F2D34F&currStreakNum=F5F5F0&currStreakLabel=F2D34F&sideNums=F5F5F0&sideLabels=888888&dates=888888&stroke=454545&card_width=360">
-            <img src="https://streak-stats.demolab.com/?user=SrinjoyeeDey&hide_border=true&background=FFFFFF&ring=9E7B00&fire=9E7B00&currStreakNum=181818&currStreakLabel=9E7B00&sideNums=181818&sideLabels=57606A&dates=57606A&stroke=D0D7DE&card_width=360" alt="SrinjoyeeDey live GitHub streak — total contributions, current and longest streak" width="360">
+            <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SrinjoyeeDey&hide_border=true&background=141414&ring=F2D34F&fire=F2D34F&currStreakNum=F5F5F0&currStreakLabel=F2D34F&sideNums=F5F5F0&sideLabels=888888&dates=888888&stroke=454545&card_width=320">
+            <img src="https://streak-stats.demolab.com/?user=SrinjoyeeDey&hide_border=true&background=FFFFFF&ring=9E7B00&fire=9E7B00&currStreakNum=181818&currStreakLabel=9E7B00&sideNums=181818&sideLabels=57606A&dates=57606A&stroke=D0D7DE&card_width=320" alt="SrinjoyeeDey live GitHub streak — total contributions, current and longest streak" width="320">
           </picture>
         </p>
         <sub><code>public github activity · auto-updated</code></sub>
