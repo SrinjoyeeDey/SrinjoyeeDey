@@ -1,17 +1,181 @@
-<p align="center">
-  <img src="assets/srinjoyee-exe-dashboard.gif" alt="SRINJOYEE.EXE — Retro Developer Desktop" width="100%" />
+<a id="home"></a>
+
+<!-- Native Retro Computer Introduction Window (adapts to GitHub light & dark themes) -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left"><code>■ &nbsp;SRINJOYEE.EXE</code></th>
+      <th align="right"><code>&nbsp;_ &nbsp;□ &nbsp;×&nbsp;</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <!-- LEFT: Native readable introduction -->
+      <td valign="middle" width="72%">
+        <sub><code>WELCOME // 01_HOME</code></sub>
+        <h1>Srinjoyee Dey</h1>
+        <p><b>Software developer, builder and problem solver.</b></p>
+        <p>
+          Computer Science student focused on building minimal, useful software,
+          contributing to open source, and exploring AI &amp; Machine Learning.
+        </p>
+        <p>
+          <code>● status: Building 1Box</code> &nbsp;·&nbsp;
+          <code>role: Software Developer</code>
+        </p>
+        <p>
+          <a href="#about"><code>[ About ]</code></a> &nbsp;
+          <a href="#projects"><code>[ Projects ]</code></a> &nbsp;
+          <a href="#tech-stack"><code>[ Tech Stack ]</code></a> &nbsp;
+          <a href="#achievements"><code>[ Achievements ]</code></a> &nbsp;
+          <a href="#contact"><code>[ Contact ]</code></a>
+        </p>
+      </td>
+      <!-- RIGHT: ONLY the standalone animated pixel-art character GIF -->
+      <td align="center" valign="bottom" width="28%">
+        <img
+          src="assets/srinjoyee-pixel-avatar.gif"
+          alt="Srinjoyee Dey — animated pixel-art avatar"
+          width="145"
+        />
+        <br>
+        <sub><code>AVATAR.EXE</code></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<!-- Native Theme-Aware Tech Stack (16 individual self-hosted monochrome SVG icons) -->
+<a id="tech-stack"></a>
+
+### `■` Tech Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg">
+    <img src="assets/icons/python-light.svg" alt="Python" title="Python" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg">
+    <img src="assets/icons/java-light.svg" alt="Java" title="Java" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg">
+    <img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/html5-dark.svg">
+    <img src="assets/icons/html5-light.svg" alt="HTML5" title="HTML5" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/css3-dark.svg">
+    <img src="assets/icons/css3-light.svg" alt="CSS3" title="CSS3" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/bootstrap-dark.svg">
+    <img src="assets/icons/bootstrap-light.svg" alt="Bootstrap" title="Bootstrap" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwindcss-dark.svg">
+    <img src="assets/icons/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg">
+    <img src="assets/icons/react-light.svg" alt="React" title="React" width="44" height="44">
+  </picture>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg">
+    <img src="assets/icons/nextjs-light.svg" alt="Next.js" title="Next.js" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg">
+    <img src="assets/icons/nodejs-light.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/express-dark.svg">
+    <img src="assets/icons/express-light.svg" alt="Express" title="Express" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg">
+    <img src="assets/icons/mongodb-light.svg" alt="MongoDB" title="MongoDB" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg">
+    <img src="assets/icons/git-light.svg" alt="Git" title="Git" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg">
+    <img src="assets/icons/github-light.svg" alt="GitHub" title="GitHub" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/postman-dark.svg">
+    <img src="assets/icons/postman-light.svg" alt="Postman" title="Postman" width="44" height="44">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/vscode-dark.svg">
+    <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="44" height="44">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="assets/srinjoyee-exe-tablet.gif" alt="TABLET.EXE — About, Projects, Achievements, Contact" width="100%" />
-</p>
+<br>
 
-<p align="center">
-  <a href="https://github.com/SrinjoyeeDey"><code>[ GitHub ]</code></a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/srinjoyee-dey"><code>[ LinkedIn ]</code></a> &nbsp;&nbsp;
-  <a href="https://x.com/Tinnii_dey"><code>[ X / Twitter ]</code></a> &nbsp;&nbsp;
-  <a href="mailto:deysrinjoyee28@example.com"><code>[ Email ]</code></a>
-</p>
+<!-- Native Tablet-Style Developer Profile Section -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" colspan="2">
+        <code>■ &nbsp;TABLET.EXE</code> &nbsp;—&nbsp;
+        <a href="#about"><code>ABOUT</code></a> ·
+        <a href="#projects"><code>PROJECTS</code></a> ·
+        <a href="#achievements"><code>ACHIEVEMENTS</code></a> ·
+        <a href="#contact"><code>CONTACT</code></a>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="55%" valign="top">
+        <a id="about"></a>
+        <h4><code>// ABOUT_ME.TXT</code></h4>
+        <p>
+          I'm a Computer Science student who enjoys turning practical ideas into
+          clean, thoughtful software — working across full-stack web development,
+          open source, and AI &amp; Machine Learning.
+        </p>
+        <p><sub><code>current quest:</code> 1Box &nbsp;·&nbsp; <code>also:</code> DSA in Java, music lover</sub></p>
+        <br>
+        <a id="projects"></a>
+        <h4><code>// PROJECTS.DIR</code></h4>
+        <ul>
+          <li><b>1Box</b> — Currently building. Focused on minimal design and everyday utility.</li>
+          <li><b>VANI</b> — Google Solution Challenge 2026 project, <b>Top 106 India</b>.</li>
+        </ul>
+      </td>
+      <td width="45%" valign="top">
+        <a id="achievements"></a>
+        <h4><code>// ACHIEVEMENTS.LOG</code></h4>
+        <ul>
+          <li><code>[ok]</code> Top 106 India — Google Solution Challenge 2026 (VANI)</li>
+          <li><code>[ok]</code> Open Source Contributor — GSSoC 2025 &amp; Hacktoberfest 2025</li>
+          <li><code>[ok]</code> GDG on Campus leadership</li>
+          <li><code>[ok]</code> Consistent LeetCode problem solving</li>
+        </ul>
+        <br>
+        <a id="contact"></a>
+        <h4><code>// CONTACT.LNK</code></h4>
+        <p>
+          <a href="https://github.com/SrinjoyeeDey"><code>[ GitHub ]</code></a> &nbsp;
+          <a href="https://www.linkedin.com/in/srinjoyee-dey"><code>[ LinkedIn ]</code></a><br>
+          <a href="https://x.com/Tinnii_dey"><code>[ X / Twitter ]</code></a> &nbsp;
+          <a href="mailto:deysrinjoyee28@example.com"><code>[ Email ]</code></a>
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <sub><code>© SRINJOYEE.EXE — less content. more personality.</code></sub>
