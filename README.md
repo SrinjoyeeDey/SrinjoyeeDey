@@ -136,16 +136,6 @@
 
 <br>
 
-<!-- Live Contributions Graph with Dashed Grid (Yellow Theme-Aware) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-    <img src="assets/contributions-light.svg" alt="My Contributions — SrinjoyeeDey live GitHub graph" width="100%">
-  </picture>
-</p>
-
-<br>
-
 <!-- Native Tablet-Style Developer Profile Section -->
 <table width="100%">
   <thead>
