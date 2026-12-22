@@ -60,6 +60,11 @@
 
 <br>
 
+<!-- Roaming Yellow Pixel Buddy with Laptop (top border patrol) -->
+<p align="center">
+  <img src="assets/yellow-buddy-roamer.gif" alt="Cute yellow pixel coding buddy roaming with laptop and coffee" width="100%" />
+</p>
+
 <!-- Retro Browser About Me Card (horizontally extended, matching reference) -->
 <a id="about"></a>
 
@@ -175,6 +180,11 @@
 </table>
 
 <br>
+
+<!-- Roaming Yellow Pixel Buddy with Laptop (center border patrol) -->
+<p align="center">
+  <img src="assets/yellow-buddy-roamer.gif" alt="Cute yellow pixel coding buddy roaming across borders with laptop" width="100%" />
+</p>
 
 <!-- Live Contributions Graph with Dashed Grid (Yellow Theme-Aware) -->
 <p align="center">
