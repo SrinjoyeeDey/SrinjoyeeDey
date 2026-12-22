@@ -1,5 +1,23 @@
 <a id="home"></a>
 
+<!-- Hero Banner + Opener + Quick Social Bar -->
+<p align="center">
+  <img src="assets/srinzz-banner.jpg" alt="SRINZZ — Srinjoyee Dey" width="100%" />
+</p>
+
+<p>
+  Computer Science student, software developer, and builder turning ideas into clean, thoughtful software. Currently building <b>1Box</b>, exploring AI &amp; Machine Learning, and contributing to open source.
+</p>
+
+<p align="center">
+  <a href="https://github.com/SrinjoyeeDey"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-262626?style=for-the-badge&logo=github&logoColor=F2D34F&labelColor=090909" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/srinjoyee-dey"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-262626?style=for-the-badge&logo=linkedin&logoColor=F2D34F&labelColor=090909" alt="LinkedIn" /></a>
+  <a href="https://x.com/Tinnii_dey"><img src="https://img.shields.io/badge/TWITTER-FOLLOW-262626?style=for-the-badge&logo=x&logoColor=F2D34F&labelColor=090909" alt="Twitter" /></a>
+  <a href="mailto:deysrinjoyee28@example.com"><img src="https://img.shields.io/badge/GMAIL-CONTACT-262626?style=for-the-badge&logo=gmail&logoColor=F2D34F&labelColor=090909" alt="Gmail" /></a>
+</p>
+
+<br>
+
 <!-- Native Retro Computer Introduction Window (adapts to GitHub light & dark themes) -->
 <table width="100%">
   <thead>
