@@ -327,6 +327,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <details>
 <summary><kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd></summary>
 <br>
+<img src="assets/win95/fav-yes-v1.gif" alt="Happy thumbs-up Srinjoyee" width="104" height="104" />
 <p><code><b>I KNEW YOU HAD EXCELLENT TASTE.</b></code></p>
 </details>
 </td>
