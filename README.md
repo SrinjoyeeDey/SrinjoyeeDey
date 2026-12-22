@@ -25,7 +25,7 @@
   <thead>
     <tr>
       <th align="left"><code>■ &nbsp;SRINJOYEE.EXE</code></th>
-      <th align="right"><code>&nbsp;_ &nbsp;□ &nbsp;×&nbsp;</code></th>
+      <th align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/win95/window-controls-dark.svg"><img src="assets/win95/window-controls-light.svg" alt="_ □ ×" width="64" height="20" align="absmiddle" /></picture></th>
     </tr>
   </thead>
   <tbody>
@@ -219,7 +219,7 @@
 <code>■ &nbsp;Computer &nbsp;—&nbsp; SRINJOYEE.EXE</code> &nbsp;&nbsp; <sub><code>tap an item to open</code></sub>
 </th>
 <th align="right">
-<code>_ &nbsp;□ &nbsp;×</code>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/win95/window-controls-dark.svg"><img src="assets/win95/window-controls-light.svg" alt="_ □ ×" width="64" height="20" align="absmiddle" /></picture>
 </th>
 </tr>
 </thead>
