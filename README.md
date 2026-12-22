@@ -47,6 +47,29 @@
 
 <br>
 
+<!-- Who Am I? (image floated left, wrapping text on right & underneath — matching reference) -->
+<a id="about"></a>
+
+<img align="left" width="245" src="assets/srinjoyee-who-am-i.jpg" alt="Srinjoyee Dey" />
+
+<p align="center"><b>Who Am I?</b></p>
+
+<p>
+  I am a <code>Computer Science</code> student, <code>Software Developer</code>, and builder currently focused on <code>1Box</code> while sharpening my problem-solving on <code>LeetCode</code>. My journey is driven by continuous learning, curiosity, and building clean, functional software for real-world problems.
+</p>
+
+<p>
+  Over time, I have developed solid experience across <code>Full Stack Web Development</code>, working with <code>React</code>, <code>Next.js</code>, <code>Tailwind CSS</code>, <code>Node.js</code>, <code>Express.js</code>, and <code>MongoDB</code>, alongside <code>Python</code> and <code>Java</code> for DSA. I am also diving deeper into <code>AI &amp; Machine Learning</code> and NLP.
+</p>
+
+<p>
+  Alongside building projects like <code>VANI</code> (recognized among the <code>Top 106 India</code> in the Google Solution Challenge 2026), I actively contribute to <code>Open Source</code> through <code>GSSoC</code> and <code>Hacktoberfest</code>, and serve in <code>GDG on Campus</code> leadership — keeping things minimal, thoughtful, and personal.
+</p>
+
+<br clear="both" />
+
+<br>
+
 <!-- Two-Column Live GitHub Dashboard: Tech Stack (left) | Live GitHub Stats (right) -->
 <a id="tech-stack"></a>
 
@@ -179,12 +202,9 @@
   <tbody>
     <tr>
       <td width="55%" valign="top">
-        <a id="about"></a>
-        <h4><code>// ABOUT_ME.TXT</code></h4>
+        <h4><code>// CURRENT_FOCUS.TXT</code></h4>
         <p>
-          I'm a Computer Science student who enjoys turning practical ideas into
-          clean, thoughtful software — working across full-stack web development,
-          open source, and AI &amp; Machine Learning.
+          Building minimal, thoughtful tools across full-stack engineering, AI &amp; ML, and open source — with a soft spot for retro interfaces and good music.
         </p>
         <p><sub><code>current quest:</code> 1Box &nbsp;·&nbsp; <code>also:</code> DSA in Java, music lover</sub></p>
         <br>
