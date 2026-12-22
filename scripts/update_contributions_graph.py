@@ -154,9 +154,9 @@ def draw_dashed_line(d, x0, y0, x1, y1, color, dash=5, gap=4):
         pos += dash + gap
 
 
-def draw_yellow_buddy(step=0, blink=False, steam_phase=0, laptop_pulse=0, facing_right=True, bob=0):
-    """Pure-Pillow cute yellow pixel coding buddy with steaming coffee mug & black laptop (36x26 -> 2x = 72x52)."""
-    W, H = 36, 26
+def draw_yellow_buddy(walk_phase=0, blink=False, steam_phase=0, laptop_pulse=0, facing_right=True, mode="walk", paused=False):
+    """Pure-Pillow cute yellow pixel coding buddy with chunky attached 4-phase walk/climb cycle (38x28 -> 2x = 76x56)."""
+    W, H = 38, 28
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     px = im.load()
 
@@ -165,10 +165,28 @@ def draw_yellow_buddy(step=0, blink=False, steam_phase=0, laptop_pulse=0, facing
             for x in range(max(0, x0), min(W, x1 + 1)):
                 px[x, y] = col
 
+    def draw_step_leg(hip_x, hip_y, dx, lift, col, foot_col):
+        """Chunky 2-segment pixel leg ALWAYS firmly attached at hip_x, stepping smoothly by dx & lifting by lift."""
+        foot_y = 24 - lift
+        mid_y = max(hip_y + 1, (hip_y + foot_y) // 2)
+        # Upper thigh anchored directly into body bottom
+        rect(hip_x, hip_y, hip_x + 1, mid_y, col)
+        # Lower shin/foot stepped forward or back (always overlaps thigh!)
+        fx = hip_x + (1 if dx > 0 else (-1 if dx < 0 else 0))
+        if abs(dx) >= 2:
+            rect(fx, mid_y, fx + 1, foot_y - 1, col)
+            toe_x = hip_x + dx
+            rect(toe_x, max(mid_y + 1, foot_y - 1), toe_x + 1, foot_y, col)
+            rect(toe_x, foot_y, toe_x + 1, foot_y, foot_col)
+        else:
+            rect(fx, mid_y, fx + 1, foot_y, col)
+            rect(fx, foot_y, fx + 1, foot_y, foot_col)
+
     Y_MAIN  = (242, 211, 79, 255)
     Y_LIGHT = (252, 232, 136, 255)
     Y_SIDE  = (212, 170, 38, 255)
     Y_DARK  = (176, 134, 22, 255)
+    FOOT_D  = (142, 104, 14, 255)
     EYE_BLK = (18, 18, 18, 255)
     BLUSH   = (244, 168, 92, 255)
     MUG_W   = (248, 244, 234, 255)
@@ -180,68 +198,130 @@ def draw_yellow_buddy(step=0, blink=False, steam_phase=0, laptop_pulse=0, facing
     LAP_T   = (64, 64, 68, 255)
     LAP_D   = (16, 16, 18, 255)
     LAP_DOT = (248, 248, 244, 255)
+    DUST_1  = (238, 214, 118, 220)
+    DUST_2  = (185, 185, 185, 165)
 
-    by = bob
-    # Legs
-    rl_y = 1 if step == 1 else 0
-    rr_y = 0 if step == 1 else 1
-    rect(11, 19 + rl_y, 12, 22 + rl_y, Y_DARK)
-    rect(18, 19 + rr_y, 19, 22 + rr_y, Y_SIDE)
-    rect(14, 19 + rr_y, 15, 23 + rr_y, Y_MAIN)
-    rect(13, 20 + rr_y, 13, 22 + rr_y, Y_SIDE)
-    rect(21, 19 + rl_y, 22, 23 + rl_y, Y_MAIN)
-    # 3D side bevel
-    rect(8, 7 + by, 9, 18 + by, Y_DARK)
-    rect(7, 9 + by, 7, 17 + by, Y_DARK)
-    rect(10, 6 + by, 10, 19 + by, Y_SIDE)
-    # Main body
-    rect(11, 5 + by, 24, 19 + by, Y_MAIN)
-    rect(10, 6 + by, 10, 18 + by, Y_MAIN)
-    rect(25, 6 + by, 25, 18 + by, Y_MAIN)
-    rect(11, 5 + by, 23, 5 + by, Y_LIGHT)
-    rect(11, 19 + by, 24, 19 + by, Y_SIDE)
-    # Arms
-    rect(7, 13 + by, 10, 14 + by, Y_SIDE)
-    rect(8, 13 + by, 10, 13 + by, Y_MAIN)
-    rect(25, 13 + by, 27, 14 + by, Y_MAIN)
-    rect(26, 12 + by, 27, 12 + by, Y_MAIN)
-    # Eyes
-    if blink:
-        rect(14, 10 + by, 16, 10 + by, EYE_BLK)
-        rect(21, 10 + by, 23, 10 + by, EYE_BLK)
+    p = walk_phase % 4
+
+    if paused:
+        by = -1 if (p in (1, 3)) else 0
+        bx = 0
+        fl_dx = fl_lift = br_dx = br_lift = 0
+        bl_dx = bl_lift = fr_dx = fr_lift = 0
+        mug_dx = mug_dy = lap_dy = 0
+    elif mode == "climb":
+        # Cute vertical stepping/climbing cycle for left & right card borders!
+        by = -1 if p in (1, 3) else 0
+        bx = -1 if p == 1 else (1 if p == 3 else 0)
+        c_tbl = [
+            ( 0, 0),  # planted low
+            (-1, 2),  # lifted
+            ( 0, 3),  # tucked high!
+            (+1, 1),  # stepping down
+        ]
+        fl_dx, fl_lift = c_tbl[p]
+        br_dx, br_lift = c_tbl[p]
+        bl_dx, bl_lift = c_tbl[(p + 2) % 4]
+        fr_dx, fr_lift = c_tbl[(p + 2) % 4]
+        mug_dx = 0
+        mug_dy = -1 if p in (1, 2) else 0
+        lap_dy = 0 if p in (0, 2) else -1
     else:
-        px[14, 10 + by] = EYE_BLK
-        px[15, 9 + by]  = EYE_BLK
-        px[16, 10 + by] = EYE_BLK
-        px[21, 10 + by] = EYE_BLK
-        px[22, 9 + by]  = EYE_BLK
-        px[23, 10 + by] = EYE_BLK
-    px[13, 12 + by] = BLUSH
-    px[24, 12 + by] = BLUSH
-    # Coffee mug + steam
-    px[7, 13 + by] = MUG_S
-    px[7, 14 + by] = MUG_S
-    rect(1, 12 + by, 6, 17 + by, MUG_W)
-    rect(1, 12 + by, 2, 17 + by, MUG_S)
-    rect(2, 17 + by, 5, 17 + by, MUG_S)
-    rect(2, 12 + by, 5, 13 + by, COFFEE)
-    rect(3, 11 + by, 4, 11 + by, MUG_W)
+        # Adorable bouncy 4-phase horizontal walk cycle!
+        by = -1 if p in (1, 3) else 0
+        bx = 0
+        stride_tbl = [
+            (+2, 0),  # contact forward, planted
+            ( 0, 0),  # passing planted under hip
+            (-2, 1),  # push-off back, heel lifts
+            ( 0, 3),  # high knee lift!
+        ]
+        fl_dx, fl_lift = stride_tbl[p]
+        br_dx, br_lift = stride_tbl[p]
+        bl_dx, bl_lift = stride_tbl[(p + 2) % 4]
+        fr_dx, fr_lift = stride_tbl[(p + 2) % 4]
+        mug_dx = 1 if p == 2 else (-1 if p == 0 else 0)
+        mug_dy = -1 if p in (1, 3) else 0
+        lap_dy = -1 if p in (1, 3) else 0
+
+    # 1. Tiny pixel footstep dust puffs on contact frames
+    if not paused and mode == "walk" and p in (0, 2):
+        px[4, 24] = DUST_2
+        px[6, 23] = DUST_1
+        px[7, 24] = DUST_2
+    elif not paused and mode == "climb" and p in (0, 2):
+        px[8, 25] = DUST_2
+        px[10, 24] = DUST_1
+
+    # 2. Back legs (behind body, darker for 3D depth)
+    draw_step_leg(11 + bx, 18 + by, bl_dx, bl_lift + 1, Y_DARK, FOOT_D)
+    draw_step_leg(18 + bx, 18 + by, br_dx, br_lift + 1, Y_SIDE, Y_DARK)
+
+    # 3. 3D left depth side bevel
+    rect(8 + bx, 8 + by, 9 + bx, 18 + by, Y_DARK)
+    rect(7 + bx, 10 + by, 7 + bx, 17 + by, Y_DARK)
+    rect(10 + bx, 7 + by, 10 + bx, 19 + by, Y_SIDE)
+
+    # 4. Main chunky boxy yellow body (#F2D34F)
+    rect(11 + bx, 6 + by, 24 + bx, 19 + by, Y_MAIN)
+    rect(10 + bx, 7 + by, 10 + bx, 18 + by, Y_MAIN)
+    rect(25 + bx, 7 + by, 25 + bx, 18 + by, Y_MAIN)
+    rect(11 + bx, 6 + by, 23 + bx, 6 + by, Y_LIGHT)
+    rect(11 + bx, 19 + by, 24 + bx, 19 + by, Y_SIDE)
+
+    # 5. Front chunky stepping legs (always connected, clearly visible under body & laptop!)
+    draw_step_leg(14 + bx, 18 + by, fl_dx, fl_lift, Y_MAIN, Y_SIDE)
+    draw_step_leg(21 + bx, 18 + by, fr_dx, fr_lift, Y_MAIN, Y_SIDE)
+
+    # 6. Outstretched swinging arms
+    rect(7 + bx + mug_dx, 13 + by + mug_dy, 10 + bx, 14 + by + mug_dy, Y_SIDE)
+    rect(8 + bx + mug_dx, 13 + by + mug_dy, 10 + bx, 13 + by + mug_dy, Y_MAIN)
+    rect(25 + bx, 13 + by + lap_dy, 27 + bx, 14 + by + lap_dy, Y_MAIN)
+    rect(26 + bx, 12 + by + lap_dy, 27 + bx, 12 + by + lap_dy, Y_MAIN)
+
+    # 7. Happy ^ ^ eyes (or cute blink!) — completely unobstructed by laptop!
+    if blink:
+        rect(14 + bx, 11 + by, 16 + bx, 11 + by, EYE_BLK)
+        rect(21 + bx, 11 + by, 23 + bx, 11 + by, EYE_BLK)
+    else:
+        px[14 + bx, 11 + by] = EYE_BLK
+        px[15 + bx, 10 + by] = EYE_BLK
+        px[16 + bx, 11 + by] = EYE_BLK
+        px[21 + bx, 11 + by] = EYE_BLK
+        px[22 + bx, 10 + by] = EYE_BLK
+        px[23 + bx, 11 + by] = EYE_BLK
+    px[13 + bx, 13 + by] = BLUSH
+    px[24 + bx, 13 + by] = BLUSH
+
+    # 8. Coffee mug + rising steam wisps
+    mx = bx + mug_dx
+    my = by + mug_dy
+    px[7 + mx, 13 + my] = MUG_S
+    px[7 + mx, 14 + my] = MUG_S
+    rect(1 + mx, 12 + my, 6 + mx, 17 + my, MUG_W)
+    rect(1 + mx, 12 + my, 2 + mx, 17 + my, MUG_S)
+    rect(2 + mx, 17 + my, 5 + mx, 17 + my, MUG_S)
+    rect(2 + mx, 12 + my, 5 + mx, 13 + my, COFFEE)
+    rect(3 + mx, 11 + my, 4 + mx, 11 + my, MUG_W)
     st = steam_phase % 3
     if st == 0:
-        px[3, 9 + by] = ST1; px[4, 7 + by] = ST2; px[3, 5 + by] = ST2
+        px[3 + mx, 9 + my] = ST1; px[4 + mx, 7 + my] = ST2; px[3 + mx, 5 + my] = ST2
     elif st == 1:
-        px[2, 8 + by] = ST1; px[4, 6 + by] = ST1; px[5, 4 + by] = ST2
+        px[2 + mx, 8 + my] = ST1; px[4 + mx, 6 + my] = ST1; px[5 + mx, 4 + my] = ST2
     else:
-        px[4, 9 + by] = ST1; px[3, 7 + by] = ST2; px[2, 5 + by] = ST2
-    # Laptop
-    rect(19, 22, 24, 23, LAP_D)
-    rect(19, 21, 22, 22, LAP_B)
-    rect(22, 16, 33, 22, LAP_B)
-    rect(22, 16, 33, 16, LAP_T)
-    rect(22, 23, 32, 23, LAP_D)
-    rect(33, 16, 34, 21, LAP_B)
+        px[4 + mx, 9 + my] = ST1; px[3 + mx, 7 + my] = ST2; px[2 + mx, 5 + my] = ST2
+
+    # 9. Carried black laptop (tucked neatly to the right so face & ALL 4 chunky feet stay clear!)
+    lx = bx + 1
+    ly = by + lap_dy
+    rect(24 + lx, 18 + ly, 27 + lx, 19 + ly, LAP_D)
+    rect(24 + lx, 17 + ly, 26 + lx, 18 + ly, LAP_B)
+    rect(26 + lx, 13 + ly, 35 + lx, 19 + ly, LAP_B)
+    rect(26 + lx, 13 + ly, 35 + lx, 13 + ly, LAP_T)
+    rect(26 + lx, 19 + ly, 34 + lx, 19 + ly, LAP_D)
+    rect(35 + lx, 13 + ly, 36 + lx, 18 + ly, LAP_B)
     dc = Y_MAIN if laptop_pulse % 4 == 3 else LAP_DOT
-    px[26, 18] = dc; px[28, 19] = LAP_DOT; px[27, 20] = dc
+    px[29 + lx, 15 + ly] = dc; px[31 + lx, 16 + ly] = LAP_DOT; px[30 + lx, 17 + ly] = dc
 
     if not facing_right:
         im = im.transpose(Image.FLIP_LEFT_RIGHT)
@@ -249,9 +329,9 @@ def draw_yellow_buddy(step=0, blink=False, steam_phase=0, laptop_pulse=0, facing
 
 
 def render_roamer_gif(recent, total_year, out_path, dark=True):
-    # Exact integer 2x pixel scale (36*2=72, 26*2=52) keeps every pixel razor sharp!
+    # Exact integer 2x pixel scale (38*2=76, 28*2=56) keeps every pixel razor sharp!
     OW, OH = 900, 386
-    sp_w, sp_h = 72, 52
+    sp_w, sp_h = 76, 56
     # Inner graph card sits centered inside
     gx0, gy0 = 54, 56
     gx1, gy1 = OW - 54, OH - 56
@@ -338,44 +418,47 @@ def render_roamer_gif(recent, total_year, out_path, dark=True):
         d.ellipse([px_i - 4, py_i - 4, px_i + 4, py_i + 4], fill=dot_fill, outline=dot_ring, width=2)
 
     # Build continuous CLOCKWISE perimeter path right around the 4 outer edges of the chart card!
-    # Buddy perches right ON all 4 outer edges of the chart card!
-    top_y = gy0 - sp_h + 2
-    bot_y = gy1 - 2
-    right_x = gx1 - 12
-    left_x = gx0 - sp_w + 12
+    # Short, bouncy per-frame step distances (~16px horiz, ~14px vert) so it WALKS instead of sliding!
+    top_y = gy0 - sp_h + 5
+    bot_y = gy1 - 4
+    right_x = gx1 - 16
+    left_x = gx0 - sp_w + 16
+
+    h_steps = 44  # ~17.5 px/step across ~772 px
+    v_steps = 20  # ~14 px/step across ~278 px
 
     waypoints = []
-    # Top border: Left -> Right (extra cute blink in center!)
-    for k in range(17):
-        x = int(round(left_x + (right_x - left_x) * (k / 16.0)))
-        waypoints.append((x, top_y, True, k == 8, 120))
-    # Right border: Top -> Bottom
-    for k in range(1, 9):
-        y = int(round(top_y + (bot_y - top_y) * (k / 8.0)))
-        waypoints.append((right_x, y, True, False, 130))
-    # Bottom border: Right -> Left (flipped facing left!)
-    for k in range(1, 17):
-        x = int(round(right_x - (right_x - left_x) * (k / 16.0)))
-        waypoints.append((x, bot_y, False, k == 8, 120))
-    # Left border: Bottom -> Top
-    for k in range(1, 8):
-        y = int(round(bot_y - (bot_y - top_y) * (k / 8.0)))
-        waypoints.append((left_x, y, False, False, 130))
+    # Top border: Left -> Right (walking!)
+    for k in range(h_steps + 1):
+        x = int(round(left_x + (right_x - left_x) * (k / float(h_steps))))
+        waypoints.append((x, top_y, True, "walk", k in (22, 23), 90))
+    # Right border: Top -> Bottom (stepping/climbing down!)
+    for k in range(1, v_steps + 1):
+        y = int(round(top_y + (bot_y - top_y) * (k / float(v_steps))))
+        waypoints.append((right_x, y, True, "climb", k == 10, 95))
+    # Bottom border: Right -> Left (flipped facing left, walking!)
+    for k in range(1, h_steps + 1):
+        x = int(round(right_x - (right_x - left_x) * (k / float(h_steps))))
+        waypoints.append((x, bot_y, False, "walk", k in (22, 23), 90))
+    # Left border: Bottom -> Top (flipped facing left, stepping/climbing up!)
+    for k in range(1, v_steps):
+        y = int(round(bot_y - (bot_y - top_y) * (k / float(v_steps))))
+        waypoints.append((left_x, y, False, "climb", k == 10, 95))
 
-    # Render frames with buddy perched/roaming right on the card borders!
+    # Render frames with buddy walking/stepping cleanly on the card borders!
     frames_rgb = []
     durs = []
-    for idx, (bx, by, facing_r, do_blink, dur) in enumerate(waypoints):
+    for idx, (bx, by, facing_r, mode, do_blink, dur) in enumerate(waypoints):
         fr = base.copy()
         buddy = draw_yellow_buddy(
-            step=idx % 2,
+            walk_phase=idx % 4,
             blink=do_blink,
-            steam_phase=idx,
-            laptop_pulse=idx,
+            steam_phase=idx // 2,
+            laptop_pulse=idx // 2,
             facing_right=facing_r,
-            bob=(-1 if idx % 2 == 0 else 0),
+            mode=mode,
+            paused=False,
         ).resize((sp_w, sp_h), Image.NEAREST)
-        # Subtle cute hop perpendicular to travel? Just small 1px bob looks crisp on all 4 sides!
         fr.alpha_composite(buddy, (max(0, min(OW - sp_w, bx)), max(0, min(OH - sp_h, by))))
         frames_rgb.append(fr.convert("RGB"))
         durs.append(dur)
