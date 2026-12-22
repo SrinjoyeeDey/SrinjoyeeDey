@@ -95,7 +95,7 @@ ________________________,d8888888ba888=,.__________________.,=8888~d88____88____
 <!-- Who Am I? (image floated left, wrapping text on right & underneath — matching reference) -->
 <a id="about"></a>
 
-<img align="left" width="235" src="assets/srinjoyee-who-am-i.jpg" alt="Srinjoyee Dey" />
+<img align="left" width="245" src="assets/srinjoyee-who-am-i.png" alt="Srinjoyee Dey — Photoshoot.JPEG" />
 
 <p align="center"><b>Who Am I?</b></p>
 
