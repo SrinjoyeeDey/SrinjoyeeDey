@@ -64,32 +64,23 @@ ___________________,d8888888ba888=,.__________________.,=8888~d88____88_________
 |                   88ba,,,,d8P                                                      |
 |                    "888888888                                                      |
 |                      ~~~~~~                                                        |</pre>
-
-        <img
-          align="right"
-          src="assets/srinjoyee-pixel-avatar.gif"
-          alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="160"
-        />
-
-        <h2>Hi! I'm Srinjoyee Dey</h2>
-        <p><b>Software developer, builder and problem solver.</b></p>
-        <p><code>CS student | Open source | AI &amp; Machine Learning</code></p>
-        <ul>
-          <li><b>Building:</b> <code>1Box</code></li>
-          <li><b>Featured:</b> <code>VANI</code> — Top 106 India, Google Solution Challenge 2026</li>
-          <li><b>Status:</b> <code>Online &amp; shipping</code></li>
-        </ul>
-        <p>
-          <a href="#about"><code>[ About ]</code></a> &nbsp;
-          <a href="#projects"><code>[ Projects ]</code></a> &nbsp;
-          <a href="#tech-stack"><code>[ Tech Stack ]</code></a> &nbsp;
-          <a href="#achievements"><code>[ Achievements ]</code></a> &nbsp;
-          <a href="#contact"><code>[ Contact ]</code></a>
-        </p>
-
-        <br clear="both" />
-
+<img align="right" src="assets/srinjoyee-pixel-avatar.gif" alt="Srinjoyee Dey — animated pixel-art avatar" width="160" />
+<h2>Hi! I'm Srinjoyee Dey</h2>
+<p><b>Software developer, builder and problem solver.</b></p>
+<p><code>CS student | Open source | AI &amp; Machine Learning</code></p>
+<ul>
+<li><b>Building:</b> <code>1Box</code></li>
+<li><b>Featured:</b> <code>VANI</code> — Top 106 India, Google Solution Challenge 2026</li>
+<li><b>Status:</b> <code>Online &amp; shipping</code></li>
+</ul>
+<p>
+<a href="#about"><code>[ About ]</code></a> &nbsp;
+<a href="#projects"><code>[ Projects ]</code></a> &nbsp;
+<a href="#tech-stack"><code>[ Tech Stack ]</code></a> &nbsp;
+<a href="#achievements"><code>[ Achievements ]</code></a> &nbsp;
+<a href="#contact"><code>[ Contact ]</code></a>
+</p>
+<br clear="both" />
 <pre>|                                                                 |\      _,,,---,,_ |
 |                                                                 /,`.-'`'    -.  ;-;|
 |_________________________________________________________________|,4-  ) )-,_..;\ ( |
