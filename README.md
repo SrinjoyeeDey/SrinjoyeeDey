@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/SrinjoyeeDey"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-262626?style=for-the-badge&logo=github&logoColor=F2D34F&labelColor=090909" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/srinjoyee-dey"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-262626?style=for-the-badge&logo=linkedin&logoColor=F2D34F&labelColor=090909" alt="LinkedIn" /></a>
-  <a href="https://x.com/Tinnii_dey"><img src="https://img.shields.io/badge/TWITTER-FOLLOW-262626?style=for-the-badge&logo=x&logoColor=F2D34F&labelColor=090909" alt="Twitter" /></a>
+  <a href="https://x.com/Srinjoyee__bee"><img src="https://img.shields.io/badge/TWITTER-FOLLOW-262626?style=for-the-badge&logo=x&logoColor=F2D34F&labelColor=090909" alt="Twitter" /></a>
   <a href="mailto:deysrinjoyee28@example.com"><img src="https://img.shields.io/badge/GMAIL-CONTACT-262626?style=for-the-badge&logo=gmail&logoColor=F2D34F&labelColor=090909" alt="Gmail" /></a>
 </p>
 
@@ -280,7 +280,7 @@
         <p>
           <a href="https://github.com/SrinjoyeeDey"><code>[ GitHub ]</code></a> &nbsp;
           <a href="https://www.linkedin.com/in/srinjoyee-dey"><code>[ LinkedIn ]</code></a><br>
-          <a href="https://x.com/Tinnii_dey"><code>[ X / Twitter ]</code></a> &nbsp;
+          <a href="https://x.com/Srinjoyee__bee"><code>[ X / Twitter ]</code></a> &nbsp;
           <a href="mailto:deysrinjoyee28@example.com"><code>[ Email ]</code></a>
         </p>
       </td>
@@ -295,7 +295,7 @@
   <br><br>
   <a href="https://github.com/SrinjoyeeDey"><img src="assets/buttons/github.svg" alt="GitHub" height="34" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/srinjoyee-dey"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;
-  <a href="https://x.com/Tinnii_dey"><img src="assets/buttons/x.svg" alt="Twitter" height="34" /></a>&nbsp;
+  <a href="https://x.com/Srinjoyee__bee"><img src="assets/buttons/x.svg" alt="Twitter" height="34" /></a>&nbsp;
   <a href="mailto:deysrinjoyee28@example.com"><img src="assets/buttons/gmail.svg" alt="Gmail" height="34" /></a>
 </p>
 
