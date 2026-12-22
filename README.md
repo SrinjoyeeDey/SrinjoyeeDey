@@ -317,7 +317,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <thead>
 <tr>
 <th colspan="2" align="center">
-<img src="assets/win95/fav-dialog-header-v2.png" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
+<img src="assets/win95/fav-dialog-header-kiss.gif" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
 </th>
 </tr>
 </thead>
@@ -327,7 +327,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <details>
 <summary><kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd></summary>
 <br>
-<p><code><b>I KNEW YOU HAD EXCELLENT TASTE.</b></code><br><i>mwah!</i> 😘💋</p>
+<p><code><b>I KNEW YOU HAD EXCELLENT TASTE.</b></code></p>
 </details>
 </td>
 <td width="50%" align="center" valign="top">
@@ -345,5 +345,5 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 
 <p align="center">
   <sub><code>Still learning. Still shipping. Still opening new tabs.</code></sub><br>
-  <b>GG, thanks for visiting my little corner of the internet — sending kisses!</b> 😘💋
+  <b>GG, thanks for visiting my little corner of the internet!</b> ♡
 </p>
