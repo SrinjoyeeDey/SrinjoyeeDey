@@ -36,55 +36,44 @@
   </thead>
   <tbody>
     <tr>
-      <!-- ONE UNIFIED FULL-WIDTH SECTION: Centered ASCII Bunny holding the full-width bar with intro + 2D character inside -->
-      <td colspan="2" valign="top">
-<pre>                                                            __
-                                                           d88b
-                                                          888888
-                                               _          888888
-                                             ,d88         888888
-                                      ____  d88'  _..     88888'
-                                     (8888\ 88' d888)     Y8888P
-                                     ___~~8 ~8  88~___    d8888
-                                 _,d888888       ~ 888888_8888
-                      _______  ,888888888===__  _,d88P~~   ~~Y88888'
-                    ,888888888888888888888888888'            `88b
-                    `~8888888888~~~~  88                      88
-                        ~~~~~~        88                      88
-                                      88  ,aa.         ,aa.   88
-                                      88  d88b         d88b   88
-                                    ,=88  Y88P         Y88P   88=,
-                                  ,d88P'   ''   _aa_    ''    `Y88b,    ___
-                                  88P'         (8888)          `Y88  ad8888b
-                                  88            ^~~^            88  d88Y~"Yb
-                          _______ "Yb._                       _.d8"d8Y    88
-________________________,d8888888ba888=,.__________________.,=8888~d88____88____________________
-|~~~~~~~~~~~~~~~~~~~~~~~~88P~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
-|                        88       88                                                           |
-|                        88ba,,,,d8P                                                           |
-|                         "888888888                                                           |
-|                           ~~~~~~                                                             |</pre>
-<img align="right" src="assets/srinjoyee-pixel-avatar.gif" alt="Srinjoyee Dey — animated pixel-art avatar" width="160" />
-<h3>Hi! I'm Srinjoyee Dey</h3>
-<p><b>Software developer, builder and problem solver.</b></p>
-<p><code>CS student | Open source | AI &amp; Machine Learning</code></p>
-<ul>
-<li><b>Building:</b> <code>1Box</code></li>
-<li><b>Featured:</b> <code>VANI</code> — Top 106 India, Google Solution Challenge 2026</li>
-<li><b>Status:</b> <code>Online &amp; shipping</code></li>
-</ul>
-<p>
-<a href="#about"><code>[About]</code></a>
-<a href="#projects"><code>[Projects]</code></a>
-<a href="#tech-stack"><code>[Tech Stack]</code></a>
-<a href="#achievements"><code>[Achievements]</code></a>
-<a href="#contact"><code>[Contact]</code></a>
-</p>
-<br clear="both" />
-<pre>|                                                                           |\      _,,,---,,_ |
-|                                                                           /,`.-'`'    -.  ;-;|
-|___________________________________________________________________________|,4-  ) )-,_..;\ ( |
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~'---''(_/--'  `-'\_)</pre>
+      <!-- LEFT: Compact ASCII bunny gripping the top border of ONE continuous introduction box -->
+      <td valign="middle" width="66%">
+<pre>                     __     __
+                    /  \   /  \
+                    |  |   |  |
+                    \  \___/  /
+                    /         \
+                   |   •   •   |
+                   |    \Y/    |
++-----------------(ooo)-----(ooo)--------------------+
+|                                                    |
+|  Hi! I'm Srinjoyee Dey                             |
+|  Software developer, builder and problem solver.   |
+|                                                    |
+|  CS student | Open source | AI &amp; Machine Learning  |
+|                                                    |
+|  • Building : 1Box                                 |
+|  • Featured : VANI (Top 106 India, GSC 2026)       |
+|  • Status   : Online &amp; shipping                    |
+|                                                    |
++----------------------------------------------------+</pre>
+        <p align="center">
+          <a href="#about"><code>[About]</code></a>
+          <a href="#projects"><code>[Projects]</code></a>
+          <a href="#tech-stack"><code>[Tech Stack]</code></a>
+          <a href="#achievements"><code>[Achievements]</code></a>
+          <a href="#contact"><code>[Contact]</code></a>
+        </p>
+      </td>
+      <!-- RIGHT: Enlarged 2D pixel-art character matching the intro box height -->
+      <td align="center" valign="middle" width="34%">
+        <img
+          src="assets/srinjoyee-pixel-avatar.gif"
+          alt="Srinjoyee Dey — animated pixel-art avatar"
+          width="215"
+        />
+        <br>
+        <sub><code>AVATAR.EXE</code></sub>
       </td>
     </tr>
   </tbody>
