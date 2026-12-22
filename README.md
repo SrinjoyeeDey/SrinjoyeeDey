@@ -181,16 +181,11 @@
 
 <br>
 
-<!-- Roaming Yellow Pixel Buddy with Laptop (center border patrol) -->
-<p align="center">
-  <img src="assets/yellow-buddy-roamer.gif" alt="Cute yellow pixel coding buddy roaming across borders with laptop" width="100%" />
-</p>
-
-<!-- Live Contributions Graph with Dashed Grid (Yellow Theme-Aware) -->
+<!-- Live Contributions Graph with Yellow Pixel Buddy Roaming All 4 Borders (Theme-Aware) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-    <img src="assets/contributions-light.svg" alt="My Contributions — SrinjoyeeDey live GitHub graph" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-roamer-dark.gif">
+    <img src="assets/contributions-roamer-light.gif" alt="My Contributions — SrinjoyeeDey live GitHub graph with roaming yellow buddy" width="100%">
   </picture>
 </p>
 

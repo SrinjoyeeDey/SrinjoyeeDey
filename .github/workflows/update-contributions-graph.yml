@@ -16,12 +16,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Regenerate contributions graph SVGs
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Regenerate contributions graph SVGs & roaming buddy GIFs
         run: python scripts/update_contributions_graph.py
       - name: Commit updated graph if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions-dark.svg assets/contributions-light.svg
+          git add assets/contributions-dark.svg assets/contributions-light.svg assets/contributions-roamer-dark.gif assets/contributions-roamer-light.gif
           git diff --cached --quiet || git commit -m "chore: update live contributions graph"
           git push
