@@ -36,31 +36,12 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT: Compact 888-style ASCII bunny physically holding ONE continuous introduction box -->
-      <td valign="middle" width="66%">
-<pre>                                 d88b
-                       _         8888
-                 (88\ 8' d88)    Y88P
-           _,d8888~8 ~8 8~_  888_888
-    ,8888888888888888888'     `~Y88'
-    `~888888~~~~  88             88
-                  88  d8b   d8b  88
-                 ,88  Y8P   Y8P  88,
-                d8P'     (88)    `Y8b  ad88b
-                88       ^~~^      88 d8Y~"8
-___________,d888ba8=,._________.,=88~d8___88__________
-|~~~~~~~~~~~88P~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
-|           88     88  Hi! I'm Srinjoyee Dey         |
-|           88ba,,d8P  Software developer, builder   |
-|            "88888"   and problem solver.           |
-|                                                    |
-|  CS student | Open source | AI &amp; Machine Learning  |
-|                                                    |
-|  • Building : 1Box                                 |
-|  • Featured : VANI (Top 106 India, GSC 2026)       |
-|  • Status   : Online &amp; shipping                    |
-|                                                    |
-+----------------------------------------------------+</pre>
+      <!-- LEFT: Centered yellow-tinted ASCII bunny gripping the top border of ONE continuous introduction box -->
+      <td align="center" valign="middle" width="64%">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/bunny-intro-dark.svg">
+          <img src="assets/bunny-intro-light.svg" alt="Hi! I'm Srinjoyee Dey — ASCII bunny holding intro box" width="510">
+        </picture>
         <p align="center">
           <a href="#about"><code>[About]</code></a>
           <a href="#projects"><code>[Projects]</code></a>
@@ -69,12 +50,12 @@ ___________,d888ba8=,._________.,=88~d8___88__________
           <a href="#contact"><code>[Contact]</code></a>
         </p>
       </td>
-      <!-- RIGHT: Enlarged 2D pixel-art character matching the intro box height -->
-      <td align="center" valign="middle" width="34%">
+      <!-- RIGHT: Centered enlarged 2D pixel-art character with matching balanced margins -->
+      <td align="center" valign="middle" width="36%">
         <img
           src="assets/srinjoyee-pixel-avatar.gif"
           alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="220"
+          width="215"
         />
         <br>
         <sub><code>AVATAR.EXE</code></sub>
