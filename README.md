@@ -36,10 +36,8 @@
   </thead>
   <tbody>
     <tr>
-      <td colspan="2" align="center">
-        <table align="center">
-          <tr>
-            <td align="left">
+      <!-- LEFT: Unified ASCII Bunny physically holding the rectangular introduction box -->
+      <td valign="middle" width="70%">
 <pre>                        888
                         888
                ,d88     88888
@@ -58,28 +56,24 @@
      88P    (8888)           d88 d88Y~"Yb
      88b                     .d8'd8Y   88
      "Yb.                    ,=888~d88~88
-,d8888888ba888=,.,.,======.,=888~d88~..88
-88P~~~~~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~Y88</pre>
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-    <tr>
-      <!-- LEFT: Native readable introduction -->
-      <td valign="middle" width="72%">
-        <sub><code>WELCOME // 01_HOME</code></sub>
-        <h1>Srinjoyee Dey</h1>
-        <p><b>Software developer, builder and problem solver.</b></p>
-        <p>
-          Computer Science student focused on building minimal, useful software,
-          contributing to open source, and exploring AI &amp; Machine Learning.
-        </p>
-        <p>
-          <code>● status: Building 1Box</code> &nbsp;·&nbsp;
-          <code>role: Software Developer</code>
-        </p>
-        <p>
+,d8888888ba888=,.,.,======.,=888~d88~..88===============
+88P~~~~~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
+88           88  Hi! I'm Srinjoyee Dey                 |
+88ba,,,,d8P  88                                        |
+ "888888888  Software developer, builder and           |
+|            problem solver.                           |
+|                                                      |
+|  CS student | Open source | AI &amp; Machine Learning    |
+|                                                      |
+|  • Building : 1Box                                   |
+|  • Featured : VANI (Top 106 India, GSC 2026)         |
+|  • Status   : Online &amp; shipping           /\         |
+|                                         /  \         |
+|                                       ,-'--'-,       |
+|======================================/ ,-''-, \======|
+                                       \_|    |_/
+                                         '----'</pre>
+        <p align="center">
           <a href="#about"><code>[ About ]</code></a> &nbsp;
           <a href="#projects"><code>[ Projects ]</code></a> &nbsp;
           <a href="#tech-stack"><code>[ Tech Stack ]</code></a> &nbsp;
@@ -87,25 +81,15 @@
           <a href="#contact"><code>[ Contact ]</code></a>
         </p>
       </td>
-      <!-- RIGHT: ONLY the standalone animated pixel-art character GIF -->
-      <td align="center" valign="bottom" width="28%">
+      <!-- RIGHT: Standalone animated 2D pixel-art character preserved -->
+      <td align="center" valign="middle" width="30%">
         <img
           src="assets/srinjoyee-pixel-avatar.gif"
           alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="145"
+          width="165"
         />
         <br>
         <sub><code>AVATAR.EXE</code></sub>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="right">
-<pre>                    |\/|
-                    |  |
-                  ,-'--'-,
-                 / ,-''-, \
-                 \_|    |_/
-                   '----'</pre>
       </td>
     </tr>
   </tbody>
