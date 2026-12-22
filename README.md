@@ -317,7 +317,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <thead>
 <tr>
 <th colspan="2" align="center">
-<img src="assets/win95/fav-dialog-header-kiss-v2.gif" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
+<img src="assets/win95/fav-dialog-header-kiss-v3.gif" alt="SRINJOYEE.EXE — Am I your favourite?" width="480" />
 </th>
 </tr>
 </thead>
@@ -332,7 +332,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 </td>
 <td width="50%" align="center" valign="top">
 <details>
-<summary><kbd>&nbsp;&nbsp;Who else?&nbsp;&nbsp;</kbd></summary>
+<summary><kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd></summary>
 <br>
 <p><code><b>WRONG. Please try again, human.</b></code></p>
 </details>
