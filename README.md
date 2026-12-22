@@ -292,16 +292,23 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 
 <br>
 
-<!-- 3x2 Animated Color-Changing Pixel-Glitch Keycaps (COMMIT · PUSH · PRAY · REPEAT · PANIC · ♥) -->
-<p align="center">
-  <a href="https://github.com/SrinjoyeeDey/SrinjoyeeDey/commits"><img src="assets/keycaps/commit.gif" alt="COMMIT" width="104" height="104" /></a>
-  <a href="https://github.com/SrinjoyeeDey?tab=repositories"><img src="assets/keycaps/push.gif" alt="PUSH" width="104" height="104" /></a>
-  <a href="#achievements"><img src="assets/keycaps/pray.gif" alt="PRAY" width="104" height="104" /></a>
-  <br>
-  <a href="#projects"><img src="assets/keycaps/repeat.gif" alt="REPEAT" width="104" height="104" /></a>
-  <a href="#tech-stack"><img src="assets/keycaps/panic.gif" alt="PANIC" width="104" height="104" /></a>
-  <a href="#contact"><img src="assets/keycaps/heart.gif" alt="♥" width="104" height="104" /></a>
-</p>
+<!-- Vintage Win95 Playlist.wpl (animated pressing buttons) + 3x2 Animated Pixel-Glitch Keycaps -->
+<table align="center" width="100%">
+  <tr>
+    <td width="52%" align="center" valign="middle">
+      <img src="assets/playlist-win95.gif" alt="Playlist.wpl — vintage Win95 player with animated buttons" width="360" />
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <a href="https://github.com/SrinjoyeeDey/SrinjoyeeDey/commits"><img src="assets/keycaps/commit.gif" alt="COMMIT" width="104" height="104" /></a>
+      <a href="https://github.com/SrinjoyeeDey?tab=repositories"><img src="assets/keycaps/push.gif" alt="PUSH" width="104" height="104" /></a>
+      <a href="#achievements"><img src="assets/keycaps/pray.gif" alt="PRAY" width="104" height="104" /></a>
+      <br>
+      <a href="#projects"><img src="assets/keycaps/repeat.gif" alt="REPEAT" width="104" height="104" /></a>
+      <a href="#tech-stack"><img src="assets/keycaps/panic.gif" alt="PANIC" width="104" height="104" /></a>
+      <a href="#contact"><img src="assets/keycaps/heart.gif" alt="♥" width="104" height="104" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <sub><code>Still learning. Still shipping. Still opening new tabs.</code></sub><br>
