@@ -157,7 +157,7 @@
             <img src="assets/icons-anim/vscode-light.gif" alt="VS Code" title="VS Code" width="84" height="84">
           </picture>
         </p>
-        <sub><code>TOOLS IN MY INVENTORY</code><br>Python, Java, JavaScript, TypeScript, C++, React, React Native, Next.js, Node.js, FastAPI, Tailwind CSS, PyTorch, TensorFlow, LangChain, OpenCV, PostgreSQL, MongoDB, Docker, AWS, Google Cloud, Unity, Blender &amp; more.</sub>
+        <sub><code>TOOLS IN MY INVENTORY</code><br><code>Python</code> <code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>C++</code> <code>React</code> <code>React Native</code> <code>Next.js</code> <code>Node.js</code> <code>FastAPI</code> <code>Tailwind CSS</code> <code>PyTorch</code> <code>TensorFlow</code> <code>LangChain</code> <code>OpenCV</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code> <code>AWS</code> <code>Google Cloud</code> <code>Unity</code> <code>Blender</code></sub>
       </td>
       <!-- RIGHT COLUMN: Live, automatically updated GitHub stats (theme-aware) -->
       <td align="center" valign="middle">
