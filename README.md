@@ -36,43 +36,44 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT: Unified ASCII Bunny physically holding the rectangular introduction box -->
+      <!-- LEFT: Exact reference ASCII Bunny physically holding the rectangular introduction box -->
       <td valign="middle" width="70%">
-<pre>                        888
-                        888
-               ,d88     88888
-              d88'      88888'
-             (8888\ 88' d888)    Y888P
-              ~8 ~8  88' 888     888'
-          ,d88888    ~~ 888888_8888
-  88888888===,d88P      ~~Y88888'
-888888888888888           '88b
-`8888888888888'            `88
-        88                  88
-       ,aa.       ,aa.      88
-       d88b       d88b      88
-      ,=88        Y88P     Y88b,
-     ,d88P'  aa   `88P      'Y88 ad8888b
-     88P    (8888)           d88 d88Y~"Yb
-     88b                     .d8'd8Y   88
-     "Yb.                    ,=888~d88~88
-,d8888888ba888=,.,.,======.,=888~d88~..88===============
-88P~~~~~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
-88           88  Hi! I'm Srinjoyee Dey                 |
-88ba,,,,d8P  88                                        |
- "888888888  Software developer, builder and           |
-|            problem solver.                           |
-|                                                      |
-|  CS student | Open source | AI &amp; Machine Learning    |
-|                                                      |
-|  • Building : 1Box                                   |
-|  • Featured : VANI (Top 106 India, GSC 2026)         |
-|  • Status   : Online &amp; shipping           /\         |
-|                                         /  \         |
-|                                       ,-'--'-,       |
-|======================================/ ,-''-, \======|
-                                       \_|    |_/
-                                         '----'</pre>
+<pre>                                         __
+                                        d88b
+                                       888888
+                            _          888888
+                          ,d88         888888
+                   ____  d88'  _..     88888'
+                  (8888\ 88' d888)     Y8888P
+                  ___~~8 ~8  88~___    d8888
+              _,d888888       ~ 888888_8888
+   _______  ,888888888===__  _,d88P~~   ~~Y88888'
+ ,888888888888888888888888888'            `88b
+ `~8888888888~~~~  88                      88
+     ~~~~~~        88                      88
+                   88  ,aa.         ,aa.   88
+                   88  d88b         d88b   88
+                 ,=88  Y88P         Y88P   88=,
+               ,d88P'   ''   _aa_    ''    `Y88b,    ___
+               88P'         (8888)          `Y88  ad8888b
+               88            ^~~^            88  d88Y~"Yb
+       _______ "Yb._                       _.d8"d8Y    88
+_____,d8888888ba888=,.__________________.,=8888~d88____88____
+|~~~~~88P~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
+|     88       88  Hi! I'm Srinjoyee Dey                     |
+|     88ba,,,,d8P                                            |
+|      "888888888  Software developer, builder and           |
+|        ~~~~~~    problem solver.                           |
+|                                                            |
+|  CS student | Open source | AI &amp; Machine Learning          |
+|                                                            |
+|  • Building : 1Box                                         |
+|  • Featured : VANI (Top 106 India, GSC 2026)               |
+|  • Status   : Online &amp; shipping                            |
+|                                         |\      _,,,---,,_ |
+|                                         /,`.-'`'    -.  ;-;|
+|________________________________________|,4-  ) )-,_..;\ (  |
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~'---''(_/--'  `-'\_)</pre>
         <p align="center">
           <a href="#about"><code>[ About ]</code></a> &nbsp;
           <a href="#projects"><code>[ Projects ]</code></a> &nbsp;
