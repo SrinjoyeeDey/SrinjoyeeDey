@@ -223,15 +223,6 @@
           <li>Contributing to open source and solving coding problems.</li>
           <li>Organising developer communities and helping fellow builders connect.</li>
         </ul>
-        <br>
-        <h4><code>// MY_PERSONALITY.EXE</code></h4>
-        <ul>
-          <li>Can spend hours debugging one missing semicolon.</li>
-          <li>Has 15 ideas and 3 browser windows dedicated to each.</li>
-          <li>Thinks "I'll just fix one thing" is a reasonable bedtime plan.</li>
-          <li>Loves clean UI, pixel art, good coffee and ambitious side projects.</li>
-          <li>Believes the best way to learn is to build something and occasionally break it.</li>
-        </ul>
       </td>
       <td width="45%" valign="top">
         <a id="achievements"></a>
@@ -243,21 +234,18 @@
           <li>GDG on Campus AOT Organizer and community building.</li>
           <li>First place at Hack Technique and Eureka pitching competition.</li>
         </ul>
-        <br>
-        <h4><code>// CURRENT_WARNING.SYS</code></h4>
-        <p>
-          <code>Low battery? Maybe.</code><br>
-          <code>Low curiosity? Never.</code>
-        </p>
-        <br>
-        <a id="contact"></a>
-        <h4><code>// CONTACT.LNK</code></h4>
-        <p>
-          <a href="https://github.com/SrinjoyeeDey"><code>[ GitHub ]</code></a> &nbsp;
-          <a href="https://www.linkedin.com/in/srinjoyee-dey"><code>[ LinkedIn ]</code></a><br>
-          <a href="https://x.com/Srinjoyee__bee"><code>[ X / Twitter ]</code></a> &nbsp;
-          <a href="mailto:deysrinjoyee28@example.com"><code>[ Email ]</code></a>
-        </p>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <h4><code>// MY_PERSONALITY.EXE</code></h4>
+        <ul>
+          <li>Can spend hours debugging one missing semicolon.</li>
+          <li>Has 15 ideas and 3 browser windows dedicated to each.</li>
+          <li>Thinks "I'll just fix one thing" is a reasonable bedtime plan.</li>
+          <li>Loves clean UI, pixel art, good coffee and ambitious side projects.</li>
+          <li>Believes the best way to learn is to build something and occasionally break it.</li>
+        </ul>
       </td>
     </tr>
   </tbody>
@@ -265,6 +253,7 @@
 
 <br>
 
+<a id="contact"></a>
 <p align="center">
   <b>You can Click here</b>
   <br><br>
