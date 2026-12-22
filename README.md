@@ -317,7 +317,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <thead>
 <tr>
 <th colspan="2" align="center">
-<img src="assets/win95/fav-dialog-header.svg" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
+<img src="assets/win95/fav-dialog-header-v2.png" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
 </th>
 </tr>
 </thead>
