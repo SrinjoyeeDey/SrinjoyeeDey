@@ -191,64 +191,84 @@
 
 <br>
 
-<!-- Native Tablet-Style Developer Profile Section -->
+<!-- Retro Win95 Computer Explorer Index (tap any row to expand natively on GitHub) -->
 <table align="center" width="100%">
-  <thead>
-    <tr>
-      <th align="left" colspan="2">
-        <code>■ &nbsp;TABLET.EXE</code> &nbsp;—&nbsp;
-        <a href="#about"><code>ABOUT</code></a> ·
-        <a href="#projects"><code>PROJECTS</code></a> ·
-        <a href="#achievements"><code>ACHIEVEMENTS</code></a> ·
-        <a href="#contact"><code>CONTACT</code></a>
-      </th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="55%" valign="top">
-        <h4><code>// ABOUT_THE_PLAYER.TXT</code></h4>
-        <p>
-          Heyyy! I'm Srinjoyee, a Computer Science undergrad who enjoys building useful things, breaking them occasionally, and figuring out why they broke.
-        </p>
-        <p>
-          I like the intersection of <b>software engineering, AI/ML and product building</b>. Give me a problem, a blank VS Code window and a little too much time. I'll probably come back with a prototype.
-        </p>
-        <br>
-        <a id="projects"></a>
-        <h4><code>// WHAT_IM_UP_TO.DIR</code></h4>
-        <ul>
-          <li>Building <b>1Box</b>, a smarter way to find and manage emails across inboxes.</li>
-          <li>Exploring AI/ML and full-stack engineering.</li>
-          <li>Contributing to open source and solving coding problems.</li>
-          <li>Organising developer communities and helping fellow builders connect.</li>
-        </ul>
-      </td>
-      <td width="45%" valign="top">
-        <a id="achievements"></a>
-        <h4><code>// ACHIEVEMENT_UNLOCKED.LOG</code></h4>
-        <ul>
-          <li>🏆 Google Solution Challenge 2026: Top 106 in India with VANI.</li>
-          <li>300+ LeetCode problems solved.</li>
-          <li>Open source contributor through GSSoC 2X and Hacktoberfest.</li>
-          <li>GDG on Campus AOT Organizer and community building.</li>
-          <li>First place at Hack Technique and Eureka pitching competition.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" valign="top">
-        <h4><code>// MY_PERSONALITY.EXE</code></h4>
-        <ul>
-          <li>Can spend hours debugging one missing semicolon.</li>
-          <li>Has 15 ideas and 3 browser windows dedicated to each.</li>
-          <li>Thinks "I'll just fix one thing" is a reasonable bedtime plan.</li>
-          <li>Loves clean UI, pixel art, good coffee and ambitious side projects.</li>
-          <li>Believes the best way to learn is to build something and occasionally break it.</li>
-        </ul>
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th align="left">
+<code>■ &nbsp;Computer &nbsp;—&nbsp; SRINJOYEE.EXE</code> &nbsp;&nbsp; <sub><code>tap an item to open</code></sub>
+</th>
+<th align="right">
+<code>_ &nbsp;□ &nbsp;×</code>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" align="left">
+<details>
+<summary>
+<img src="assets/win95/disk.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>About Me (C:)</b> &nbsp;<sub><code>// ABOUT_THE_PLAYER.TXT</code></sub>
+</summary>
+<p>
+Heyyy! I'm Srinjoyee, a Computer Science undergrad who enjoys building useful things, breaking them occasionally, and figuring out why they broke.
+</p>
+<p>
+I like the intersection of <b>software engineering, AI/ML and product building</b>. Give me a problem, a blank VS Code window and a little too much time. I'll probably come back with a prototype.
+</p>
+</details>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<a id="projects"></a>
+<details>
+<summary>
+<img src="assets/win95/folder.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>What I'm Up To</b> &nbsp;<sub><code>// WHAT_IM_UP_TO.DIR</code></sub>
+</summary>
+<ul>
+<li>Building <b>1Box</b>, a smarter way to find and manage emails across inboxes.</li>
+<li>Exploring AI/ML and full-stack engineering.</li>
+<li>Contributing to open source and solving coding problems.</li>
+<li>Organising developer communities and helping fellow builders connect.</li>
+</ul>
+</details>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<a id="achievements"></a>
+<details>
+<summary>
+<img src="assets/win95/folder-achievements.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>Achievements</b> &nbsp;<sub><code>// ACHIEVEMENT_UNLOCKED.LOG</code></sub>
+</summary>
+<ul>
+<li>🏆 Google Solution Challenge 2026: Top 106 in India with VANI.</li>
+<li>300+ LeetCode problems solved.</li>
+<li>Open source contributor through GSSoC 2X and Hacktoberfest.</li>
+<li>GDG on Campus AOT Organizer and community building.</li>
+<li>First place at Hack Technique and Eureka pitching competition.</li>
+</ul>
+</details>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<details>
+<summary>
+<img src="assets/win95/floppy.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>My Personality (A:)</b> &nbsp;<sub><code>// MY_PERSONALITY.EXE</code></sub>
+</summary>
+<ul>
+<li>Can spend hours debugging one missing semicolon.</li>
+<li>Has 15 ideas and 3 browser windows dedicated to each.</li>
+<li>Thinks "I'll just fix one thing" is a reasonable bedtime plan.</li>
+<li>Loves clean UI, pixel art, good coffee and ambitious side projects.</li>
+<li>Believes the best way to learn is to build something and occasionally break it.</li>
+</ul>
+</details>
+</td>
+</tr>
+</tbody>
 </table>
 
 <br>
