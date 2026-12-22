@@ -332,9 +332,9 @@ def render_roamer_gif(recent, total_year, out_path, dark=True):
     # Exact integer 2x pixel scale (38*2=76, 28*2=56) keeps every pixel razor sharp!
     OW, OH = 900, 386
     sp_w, sp_h = 76, 56
-    # Inner graph card sits centered inside
-    gx0, gy0 = 54, 56
-    gx1, gy1 = OW - 54, OH - 56
+    # Symmetrical 56px outer margin around the card on all 4 sides for the walking buddy!
+    gx0, gy0 = 56, 56
+    gx1, gy1 = OW - 56, OH - 56
     gw, gh = gx1 - gx0, gy1 - gy0
 
     if dark:
@@ -417,49 +417,56 @@ def render_roamer_gif(recent, total_year, out_path, dark=True):
     for px_i, py_i in pts:
         d.ellipse([px_i - 4, py_i - 4, px_i + 4, py_i + 4], fill=dot_fill, outline=dot_ring, width=2)
 
-    # Build continuous CLOCKWISE perimeter path right around the 4 outer edges of the chart card!
-    # Short, bouncy per-frame step distances (~16px horiz, ~14px vert) so it WALKS instead of sliding!
-    top_y = gy0 - sp_h + 5
-    bot_y = gy1 - 4
-    right_x = gx1 - 16
-    left_x = gx0 - sp_w + 16
+    # Build continuous CLOCKWISE perimeter path where the buddy's FEET ALWAYS attach directly to the card border!
+    # In the 76x56 (0 deg) sprite, planted foot bottom is at local y=49 (7 px from bottom edge of canvas).
+    # Rotating cleanly (0, -90, 180, +90) keeps the buddy facing forward and feet planted flush on all 4 borders!
+    foot_from_top = 49    # exact bottom pixel of planted feet at 2x scale
+    foot_from_end = sp_h - foot_from_top  # 7 px
 
-    h_steps = 44  # ~17.5 px/step across ~772 px
-    v_steps = 20  # ~14 px/step across ~278 px
+    # Corner-safe travel spans along each straight edge
+    hx_min, hx_max = gx0 - 12, gx1 - 60
+    vy_min, vy_max = gy0 - 12, gy1 - 60
 
+    h_steps = 44  # ~16.4 px/step across ~720 px
+    v_steps = 18  # ~12.5 px/step across ~226 px
+
+    # (paste_x, paste_y, rot_deg, do_blink, dur_ms)
     waypoints = []
-    # Top border: Left -> Right (walking!)
+    # Top border: Left -> Right (0 deg, upright, feet on gy0!)
     for k in range(h_steps + 1):
-        x = int(round(left_x + (right_x - left_x) * (k / float(h_steps))))
-        waypoints.append((x, top_y, True, "walk", k in (22, 23), 90))
-    # Right border: Top -> Bottom (stepping/climbing down!)
+        x = int(round(hx_min + (hx_max - hx_min) * (k / float(h_steps))))
+        waypoints.append((x, gy0 - foot_from_top, 0, k in (22, 23), 90))
+    # Right border: Top -> Bottom (-90 deg CW, feet on gx1!)
     for k in range(1, v_steps + 1):
-        y = int(round(top_y + (bot_y - top_y) * (k / float(v_steps))))
-        waypoints.append((right_x, y, True, "climb", k == 10, 95))
-    # Bottom border: Right -> Left (flipped facing left, walking!)
+        y = int(round(vy_min + (vy_max - vy_min) * (k / float(v_steps))))
+        waypoints.append((gx1 - foot_from_end, y, -90, k == 9, 95))
+    # Bottom border: Right -> Left (180 deg, feet on gy1!)
     for k in range(1, h_steps + 1):
-        x = int(round(right_x - (right_x - left_x) * (k / float(h_steps))))
-        waypoints.append((x, bot_y, False, "walk", k in (22, 23), 90))
-    # Left border: Bottom -> Top (flipped facing left, stepping/climbing up!)
+        x = int(round(hx_max - (hx_max - hx_min) * (k / float(h_steps))))
+        waypoints.append((x, gy1 - foot_from_end, 180, k in (22, 23), 90))
+    # Left border: Bottom -> Top (+90 deg CCW, feet on gx0!)
     for k in range(1, v_steps):
-        y = int(round(bot_y - (bot_y - top_y) * (k / float(v_steps))))
-        waypoints.append((left_x, y, False, "climb", k == 10, 95))
+        y = int(round(vy_max - (vy_max - vy_min) * (k / float(v_steps))))
+        waypoints.append((gx0 - foot_from_top, y, 90, k == 9, 95))
 
-    # Render frames with buddy walking/stepping cleanly on the card borders!
+    # Render frames with buddy walking seamlessly around all 4 graph borders!
     frames_rgb = []
     durs = []
-    for idx, (bx, by, facing_r, mode, do_blink, dur) in enumerate(waypoints):
+    for idx, (bx, by, rot_deg, do_blink, dur) in enumerate(waypoints):
         fr = base.copy()
         buddy = draw_yellow_buddy(
             walk_phase=idx % 4,
             blink=do_blink,
             steam_phase=idx // 2,
             laptop_pulse=idx // 2,
-            facing_right=facing_r,
-            mode=mode,
+            facing_right=True,
+            mode="walk",
             paused=False,
         ).resize((sp_w, sp_h), Image.NEAREST)
-        fr.alpha_composite(buddy, (max(0, min(OW - sp_w, bx)), max(0, min(OH - sp_h, by))))
+        if rot_deg != 0:
+            buddy = buddy.rotate(rot_deg, expand=True)
+        bw, bh = buddy.size
+        fr.alpha_composite(buddy, (max(0, min(OW - bw, bx)), max(0, min(OH - bh, by))))
         frames_rgb.append(fr.convert("RGB"))
         durs.append(dur)
 
