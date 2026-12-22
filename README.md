@@ -312,7 +312,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 
 <br>
 
-<!-- Vintage Win95 Interactive Dialog Popup (click Yes or Who else? to reveal answer natively on GitHub) -->
+<!-- Vintage Win95 Interactive Dialog Popup (native <kbd> buttons inside <details> — never redirects!) -->
 <table align="center" width="480">
 <thead>
 <tr>
@@ -325,13 +325,15 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <tr>
 <td width="50%" align="center" valign="top">
 <details>
-<summary><img src="assets/win95/btn-yes.svg" alt="Yes" width="156" height="40" align="absmiddle" /></summary>
+<summary><kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd></summary>
+<br>
 <p><code><b>I KNEW YOU HAD EXCELLENT TASTE.</b></code></p>
 </details>
 </td>
 <td width="50%" align="center" valign="top">
 <details>
-<summary><img src="assets/win95/btn-who-else.svg" alt="Who else?" width="156" height="40" align="absmiddle" /></summary>
+<summary><kbd>&nbsp;&nbsp;Who else?&nbsp;&nbsp;</kbd></summary>
+<br>
 <p><code><b>WRONG. Please try again, human.</b></code></p>
 </details>
 </td>
