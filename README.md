@@ -36,61 +36,64 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT: Exact reference ASCII Bunny physically holding the rectangular introduction box -->
-      <td valign="middle" width="70%">
-<pre>                                         __
-                                        d88b
-                                       888888
-                            _          888888
-                          ,d88         888888
-                   ____  d88'  _..     88888'
-                  (8888\ 88' d888)     Y8888P
-                  ___~~8 ~8  88~___    d8888
-              _,d888888       ~ 888888_8888
-   _______  ,888888888===__  _,d88P~~   ~~Y88888'
- ,888888888888888888888888888'            `88b
- `~8888888888~~~~  88                      88
-     ~~~~~~        88                      88
-                   88  ,aa.         ,aa.   88
-                   88  d88b         d88b   88
-                 ,=88  Y88P         Y88P   88=,
-               ,d88P'   ''   _aa_    ''    `Y88b,    ___
-               88P'         (8888)          `Y88  ad8888b
-               88            ^~~^            88  d88Y~"Yb
-       _______ "Yb._                       _.d8"d8Y    88
-_____,d8888888ba888=,.__________________.,=8888~d88____88____
-|~~~~~88P~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
-|     88       88  Hi! I'm Srinjoyee Dey                     |
-|     88ba,,,,d8P                                            |
-|      "888888888  Software developer, builder and           |
-|        ~~~~~~    problem solver.                           |
-|                                                            |
-|  CS student | Open source | AI &amp; Machine Learning          |
-|                                                            |
-|  • Building : 1Box                                         |
-|  • Featured : VANI (Top 106 India, GSC 2026)               |
-|  • Status   : Online &amp; shipping                            |
-|                                         |\      _,,,---,,_ |
-|                                         /,`.-'`'    -.  ;-;|
-|________________________________________|,4-  ) )-,_..;\ (  |
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~'---''(_/--'  `-'\_)</pre>
-        <p align="center">
+      <!-- ONE UNIFIED FULL-WIDTH SECTION: Centered ASCII Bunny holding the wide bar with intro + 2D character inside -->
+      <td colspan="2" valign="top">
+<pre>                                                       __
+                                                      d88b
+                                                     888888
+                                          _          888888
+                                        ,d88         888888
+                                 ____  d88'  _..     88888'
+                                (8888\ 88' d888)     Y8888P
+                                ___~~8 ~8  88~___    d8888
+                            _,d888888       ~ 888888_8888
+                 _______  ,888888888===__  _,d88P~~   ~~Y88888'
+               ,888888888888888888888888888'            `88b
+               `~8888888888~~~~  88                      88
+                   ~~~~~~        88                      88
+                                 88  ,aa.         ,aa.   88
+                                 88  d88b         d88b   88
+                               ,=88  Y88P         Y88P   88=,
+                             ,d88P'   ''   _aa_    ''    `Y88b,    ___
+                             88P'         (8888)          `Y88  ad8888b
+                             88            ^~~^            88  d88Y~"Yb
+                     _______ "Yb._                       _.d8"d8Y    88
+___________________,d8888888ba888=,.__________________.,=8888~d88____88_______________
+|~~~~~~~~~~~~~~~~~~~88P~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
+|                   88       88                                                      |
+|                   88ba,,,,d8P                                                      |
+|                    "888888888                                                      |
+|                      ~~~~~~                                                        |</pre>
+
+        <img
+          align="right"
+          src="assets/srinjoyee-pixel-avatar.gif"
+          alt="Srinjoyee Dey — animated pixel-art avatar"
+          width="160"
+        />
+
+        <h2>Hi! I'm Srinjoyee Dey</h2>
+        <p><b>Software developer, builder and problem solver.</b></p>
+        <p><code>CS student | Open source | AI &amp; Machine Learning</code></p>
+        <ul>
+          <li><b>Building:</b> <code>1Box</code></li>
+          <li><b>Featured:</b> <code>VANI</code> — Top 106 India, Google Solution Challenge 2026</li>
+          <li><b>Status:</b> <code>Online &amp; shipping</code></li>
+        </ul>
+        <p>
           <a href="#about"><code>[ About ]</code></a> &nbsp;
           <a href="#projects"><code>[ Projects ]</code></a> &nbsp;
           <a href="#tech-stack"><code>[ Tech Stack ]</code></a> &nbsp;
           <a href="#achievements"><code>[ Achievements ]</code></a> &nbsp;
           <a href="#contact"><code>[ Contact ]</code></a>
         </p>
-      </td>
-      <!-- RIGHT: Standalone animated 2D pixel-art character preserved -->
-      <td align="center" valign="middle" width="30%">
-        <img
-          src="assets/srinjoyee-pixel-avatar.gif"
-          alt="Srinjoyee Dey — animated pixel-art avatar"
-          width="165"
-        />
-        <br>
-        <sub><code>AVATAR.EXE</code></sub>
+
+        <br clear="both" />
+
+<pre>|                                                                 |\      _,,,---,,_ |
+|                                                                 /,`.-'`'    -.  ;-;|
+|_________________________________________________________________|,4-  ) )-,_..;\ ( |
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~'---''(_/--'  `-'\_)</pre>
       </td>
     </tr>
   </tbody>
