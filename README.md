@@ -86,75 +86,75 @@
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT COLUMN: Edge-to-edge 4x4 square grid of 84x84 theme-aware SVG tech icons -->
+      <!-- LEFT COLUMN: Edge-to-edge 4x4 square grid of 84x84 theme-aware random-pressing keycap GIFs -->
       <td align="center" valign="middle">
         <p>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg">
-            <img src="assets/icons/python-light.svg" alt="Python" title="Python" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/python-dark.gif">
+            <img src="assets/icons-anim/python-light.gif" alt="Python" title="Python" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg">
-            <img src="assets/icons/java-light.svg" alt="Java" title="Java" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/java-dark.gif">
+            <img src="assets/icons-anim/java-light.gif" alt="Java" title="Java" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg">
-            <img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/javascript-dark.gif">
+            <img src="assets/icons-anim/javascript-light.gif" alt="JavaScript" title="JavaScript" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/html5-dark.svg">
-            <img src="assets/icons/html5-light.svg" alt="HTML5" title="HTML5" width="84" height="84">
-          </picture>
-          <br>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/css3-dark.svg">
-            <img src="assets/icons/css3-light.svg" alt="CSS3" title="CSS3" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/bootstrap-dark.svg">
-            <img src="assets/icons/bootstrap-light.svg" alt="Bootstrap" title="Bootstrap" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwindcss-dark.svg">
-            <img src="assets/icons/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg">
-            <img src="assets/icons/react-light.svg" alt="React" title="React" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/html5-dark.gif">
+            <img src="assets/icons-anim/html5-light.gif" alt="HTML5" title="HTML5" width="84" height="84">
           </picture>
           <br>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg">
-            <img src="assets/icons/nextjs-light.svg" alt="Next.js" title="Next.js" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/css3-dark.gif">
+            <img src="assets/icons-anim/css3-light.gif" alt="CSS3" title="CSS3" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg">
-            <img src="assets/icons/nodejs-light.svg" alt="Node.js" title="Node.js" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/bootstrap-dark.gif">
+            <img src="assets/icons-anim/bootstrap-light.gif" alt="Bootstrap" title="Bootstrap" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/express-dark.svg">
-            <img src="assets/icons/express-light.svg" alt="Express" title="Express" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/tailwindcss-dark.gif">
+            <img src="assets/icons-anim/tailwindcss-light.gif" alt="Tailwind CSS" title="Tailwind CSS" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg">
-            <img src="assets/icons/mongodb-light.svg" alt="MongoDB" title="MongoDB" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/react-dark.gif">
+            <img src="assets/icons-anim/react-light.gif" alt="React" title="React" width="84" height="84">
           </picture>
           <br>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg">
-            <img src="assets/icons/git-light.svg" alt="Git" title="Git" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/nextjs-dark.gif">
+            <img src="assets/icons-anim/nextjs-light.gif" alt="Next.js" title="Next.js" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg">
-            <img src="assets/icons/github-light.svg" alt="GitHub" title="GitHub" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/nodejs-dark.gif">
+            <img src="assets/icons-anim/nodejs-light.gif" alt="Node.js" title="Node.js" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/postman-dark.svg">
-            <img src="assets/icons/postman-light.svg" alt="Postman" title="Postman" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/express-dark.gif">
+            <img src="assets/icons-anim/express-light.gif" alt="Express" title="Express" width="84" height="84">
           </picture>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/vscode-dark.svg">
-            <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="84" height="84">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/mongodb-dark.gif">
+            <img src="assets/icons-anim/mongodb-light.gif" alt="MongoDB" title="MongoDB" width="84" height="84">
+          </picture>
+          <br>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/git-dark.gif">
+            <img src="assets/icons-anim/git-light.gif" alt="Git" title="Git" width="84" height="84">
+          </picture>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/github-dark.gif">
+            <img src="assets/icons-anim/github-light.gif" alt="GitHub" title="GitHub" width="84" height="84">
+          </picture>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/postman-dark.gif">
+            <img src="assets/icons-anim/postman-light.gif" alt="Postman" title="Postman" width="84" height="84">
+          </picture>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/icons-anim/vscode-dark.gif">
+            <img src="assets/icons-anim/vscode-light.gif" alt="VS Code" title="VS Code" width="84" height="84">
           </picture>
         </p>
         <sub><code>TOOLS IN MY INVENTORY</code><br>Java, Python, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Git, Docker, AWS and more.</sub>
