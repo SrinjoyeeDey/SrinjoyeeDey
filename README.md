@@ -76,82 +76,32 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="56%" align="left"><code>■ &nbsp;TECH_STACK.CFG</code></th>
-      <th width="44%" align="left"><code>■ &nbsp;LIVE_STATS.SYS</code></th>
+      <th width="54%" align="left"><code>■ &nbsp;TECH_STACK.CFG</code></th>
+      <th width="46%" align="left"><code>■ &nbsp;LIVE_STATS.SYS</code></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <!-- LEFT COLUMN: Edge-to-edge 4x4 square grid of 84x84 theme-aware SVG tech icons -->
+      <!-- LEFT COLUMN: Verified for-the-badge tech stack pills matching reference -->
       <td align="center" valign="middle">
         <p>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg">
-            <img src="assets/icons/python-light.svg" alt="Python" title="Python" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg">
-            <img src="assets/icons/java-light.svg" alt="Java" title="Java" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg">
-            <img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/html5-dark.svg">
-            <img src="assets/icons/html5-light.svg" alt="HTML5" title="HTML5" width="84" height="84">
-          </picture>
-          <br>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/css3-dark.svg">
-            <img src="assets/icons/css3-light.svg" alt="CSS3" title="CSS3" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/bootstrap-dark.svg">
-            <img src="assets/icons/bootstrap-light.svg" alt="Bootstrap" title="Bootstrap" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwindcss-dark.svg">
-            <img src="assets/icons/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg">
-            <img src="assets/icons/react-light.svg" alt="React" title="React" width="84" height="84">
-          </picture>
-          <br>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg">
-            <img src="assets/icons/nextjs-light.svg" alt="Next.js" title="Next.js" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg">
-            <img src="assets/icons/nodejs-light.svg" alt="Node.js" title="Node.js" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/express-dark.svg">
-            <img src="assets/icons/express-light.svg" alt="Express" title="Express" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg">
-            <img src="assets/icons/mongodb-light.svg" alt="MongoDB" title="MongoDB" width="84" height="84">
-          </picture>
-          <br>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg">
-            <img src="assets/icons/git-light.svg" alt="Git" title="Git" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg">
-            <img src="assets/icons/github-light.svg" alt="GitHub" title="GitHub" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/postman-dark.svg">
-            <img src="assets/icons/postman-light.svg" alt="Postman" title="Postman" width="84" height="84">
-          </picture>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/icons/vscode-dark.svg">
-            <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="84" height="84">
-          </picture>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+          <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+          <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+          <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+          <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+          <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+          <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+          <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+          <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+          <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+          <img src="https://img.shields.io/badge/ShadCN-4B5563?style=for-the-badge" alt="ShadCN" />
         </p>
       </td>
       <!-- RIGHT COLUMN: Live, automatically updated GitHub stats (theme-aware) -->
