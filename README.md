@@ -310,6 +310,37 @@ I like the intersection of <b>software engineering, AI/ML and product building</
   </tr>
 </table>
 
+<br>
+
+<!-- Vintage Win95 Interactive Dialog Popup (click Yes or Who else? to reveal answer natively on GitHub) -->
+<table align="center" width="480">
+<thead>
+<tr>
+<th colspan="2" align="center">
+<img src="assets/win95/fav-dialog-header.svg" alt="SRINJOYEE.EXE — Am I your favourite?" width="460" />
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="50%" align="center" valign="top">
+<details>
+<summary><img src="assets/win95/btn-yes.svg" alt="Yes" width="156" height="40" align="absmiddle" /></summary>
+<p><code><b>I KNEW YOU HAD EXCELLENT TASTE.</b></code></p>
+</details>
+</td>
+<td width="50%" align="center" valign="top">
+<details>
+<summary><img src="assets/win95/btn-who-else.svg" alt="Who else?" width="156" height="40" align="absmiddle" /></summary>
+<p><code><b>WRONG. Please try again, human.</b></code></p>
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
 <p align="center">
   <sub><code>Still learning. Still shipping. Still opening new tabs.</code></sub><br>
   <b>GG, thanks for visiting my little corner of the internet!</b> ♡
