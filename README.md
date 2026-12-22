@@ -50,20 +50,20 @@
 <!-- Who Am I? (image floated left, wrapping text on right & underneath — matching reference) -->
 <a id="about"></a>
 
-<img align="left" width="245" src="assets/srinjoyee-who-am-i.jpg" alt="Srinjoyee Dey" />
+<img align="left" width="235" src="assets/srinjoyee-who-am-i.jpg" alt="Srinjoyee Dey" />
 
 <p align="center"><b>Who Am I?</b></p>
 
 <p>
-  I am a <code>Computer Science</code> student, <code>Software Developer</code>, and builder currently focused on <code>1Box</code> while sharpening my problem-solving on <code>LeetCode</code>. My journey is driven by continuous learning, curiosity, and building clean, functional software for real-world problems.
+  I am a <code>Computer Science</code> student, <code>Software Developer</code>, and builder currently focused on <code>1Box</code> while sharpening my problem-solving on <code>LeetCode</code>. My journey is driven by continuous learning, curiosity, and a commitment to building clean, functional software for real-world needs.
 </p>
 
 <p>
-  Over time, I have developed solid experience across <code>Full Stack Web Development</code>, working with <code>React</code>, <code>Next.js</code>, <code>Tailwind CSS</code>, <code>Node.js</code>, <code>Express.js</code>, and <code>MongoDB</code>, alongside <code>Python</code> and <code>Java</code> for DSA. I am also diving deeper into <code>AI &amp; Machine Learning</code> and NLP.
+  Over time, I have developed solid experience across <code>Full Stack Web Development</code>, working with <code>React</code>, <code>Next.js</code>, <code>Tailwind CSS</code>, <code>Node.js</code>, <code>Express.js</code>, and <code>MongoDB</code>, alongside <code>Python</code> and <code>Java</code> for DSA. I am also exploring <code>AI &amp; Machine Learning</code> and NLP to connect thoughtful interfaces with intelligent systems.
 </p>
 
 <p>
-  Alongside building projects like <code>VANI</code> (recognized among the <code>Top 106 India</code> in the Google Solution Challenge 2026), I actively contribute to <code>Open Source</code> through <code>GSSoC</code> and <code>Hacktoberfest</code>, and serve in <code>GDG on Campus</code> leadership — keeping things minimal, thoughtful, and personal.
+  Alongside building projects like <code>VANI</code> (recognized among the <code>Top 106 India</code> in the Google Solution Challenge 2026), I actively contribute to <code>Open Source</code> through <code>GSSoC</code> and <code>Hacktoberfest</code>, and serve in <code>GDG on Campus</code> leadership. From designing clean user experiences to collaborating with developer communities, every project pushes me to write sharper code, learn faster, and build software with real personality.
 </p>
 
 <br clear="both" />
@@ -173,6 +173,16 @@
     </tr>
   </tbody>
 </table>
+
+<br>
+
+<!-- Live Contributions Graph with Dashed Grid (Yellow Theme-Aware) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+    <img src="assets/contributions-light.svg" alt="My Contributions — SrinjoyeeDey live GitHub graph" width="100%">
+  </picture>
+</p>
 
 <br>
 
