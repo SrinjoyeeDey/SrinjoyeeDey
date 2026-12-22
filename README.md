@@ -6,18 +6,19 @@
 </p>
 
 <p align="center">
-  Computer Science student, software developer, and builder turning ideas into clean, thoughtful software. Currently building <b>1Box</b>, exploring AI &amp; Machine Learning, and contributing to open source.
+  I write code, build things that sometimes work on the first try (rarely), and turn random ideas into actual projects.<br>
+  <b>Computer Science student | Software Developer | Builder</b>
 </p>
 
 <br>
 
 <!-- Welcome Corner + Peeking ASCII Bunny wrapping the SRINJOYEE.EXE 2D Character Window -->
 <p align="center">
-  <b>✧ WELCOME TO MY DIGITAL CORNER ✧</b>
+  <b>✧ WELCOME, PLAYER 01. ✧</b>
   <br><br>
-  <img src="https://img.shields.io/badge/Status-Building_1Box-F2D34F?style=flat-square&labelColor=090909" alt="Status: Building 1Box" />
-  <img src="https://img.shields.io/badge/Focus-Full_Stack_%26_AI%2FML-F2D34F?style=flat-square&labelColor=090909" alt="Focus: Full Stack & AI/ML" />
-  <img src="https://img.shields.io/badge/Field-Computer_Science-F2D34F?style=flat-square&labelColor=090909" alt="Field: Computer Science" />
+  <img src="https://img.shields.io/badge/CURRENT_QUEST-1Box-F2D34F?style=flat-square&labelColor=090909" alt="CURRENT QUEST: 1Box" />
+  <img src="https://img.shields.io/badge/SIDE_QUEST-Open_Source-F2D34F?style=flat-square&labelColor=090909" alt="SIDE QUEST: Open Source" />
+  <img src="https://img.shields.io/badge/STATUS-Still_debugging_life-F2D34F?style=flat-square&labelColor=090909" alt="STATUS: Still debugging life" />
 </p>
 
 <table align="center" width="100%">
@@ -63,7 +64,7 @@
 <a id="about"></a>
 
 <p align="center">
-  <img src="assets/about-browser-card.png" alt="About Srinjoyee Dey — www.srinjoyee.dev" width="100%" />
+  <img src="assets/about-browser-card.png" alt="About Srinjoyee Dey — srinjoyee.tech" width="100%" />
 </p>
 
 <br>
@@ -151,6 +152,7 @@
             <img src="assets/icons/vscode-light.svg" alt="VS Code" title="VS Code" width="84" height="84">
           </picture>
         </p>
+        <sub><code>TOOLS IN MY INVENTORY</code><br>Java, Python, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Git, Docker, AWS and more.</sub>
       </td>
       <!-- RIGHT COLUMN: Live, automatically updated GitHub stats (theme-aware) -->
       <td align="center" valign="middle">
@@ -200,28 +202,48 @@
   <tbody>
     <tr>
       <td width="55%" valign="top">
-        <h4><code>// CURRENT_FOCUS.TXT</code></h4>
+        <h4><code>// ABOUT_THE_PLAYER.TXT</code></h4>
         <p>
-          Building minimal, thoughtful tools across full-stack engineering, AI &amp; ML, and open source — with a soft spot for retro interfaces and good music.
+          Heyyy! I'm Srinjoyee, a Computer Science undergrad who enjoys building useful things, breaking them occasionally, and figuring out why they broke.
         </p>
-        <p><sub><code>current quest:</code> 1Box &nbsp;·&nbsp; <code>also:</code> DSA in Java, music lover</sub></p>
+        <p>
+          I like the intersection of <b>software engineering, AI/ML and product building</b>. Give me a problem, a blank VS Code window and a little too much time. I'll probably come back with a prototype.
+        </p>
         <br>
         <a id="projects"></a>
-        <h4><code>// PROJECTS.DIR</code></h4>
+        <h4><code>// WHAT_IM_UP_TO.DIR</code></h4>
         <ul>
-          <li><b>1Box</b> — Currently building. Focused on minimal design and everyday utility.</li>
-          <li><b>VANI</b> — Google Solution Challenge 2026 project, <b>Top 106 India</b>.</li>
+          <li>Building <b>1Box</b>, a smarter way to find and manage emails across inboxes.</li>
+          <li>Exploring AI/ML and full-stack engineering.</li>
+          <li>Contributing to open source and solving coding problems.</li>
+          <li>Organising developer communities and helping fellow builders connect.</li>
+        </ul>
+        <br>
+        <h4><code>// MY_PERSONALITY.EXE</code></h4>
+        <ul>
+          <li>Can spend hours debugging one missing semicolon.</li>
+          <li>Has 15 ideas and 3 browser windows dedicated to each.</li>
+          <li>Thinks "I'll just fix one thing" is a reasonable bedtime plan.</li>
+          <li>Loves clean UI, pixel art, good coffee and ambitious side projects.</li>
+          <li>Believes the best way to learn is to build something and occasionally break it.</li>
         </ul>
       </td>
       <td width="45%" valign="top">
         <a id="achievements"></a>
-        <h4><code>// ACHIEVEMENTS.LOG</code></h4>
+        <h4><code>// ACHIEVEMENT_UNLOCKED.LOG</code></h4>
         <ul>
-          <li><code>[ok]</code> Top 106 India — Google Solution Challenge 2026 (VANI)</li>
-          <li><code>[ok]</code> Open Source Contributor — GSSoC 2025 &amp; Hacktoberfest 2025</li>
-          <li><code>[ok]</code> GDG on Campus leadership</li>
-          <li><code>[ok]</code> Consistent LeetCode problem solving</li>
+          <li>🏆 Google Solution Challenge 2026: Top 106 in India with VANI.</li>
+          <li>300+ LeetCode problems solved.</li>
+          <li>Open source contributor through GSSoC 2X and Hacktoberfest.</li>
+          <li>GDG on Campus AOT Organizer and community building.</li>
+          <li>First place at Hack Technique and Eureka pitching competition.</li>
         </ul>
+        <br>
+        <h4><code>// CURRENT_WARNING.SYS</code></h4>
+        <p>
+          <code>Low battery? Maybe.</code><br>
+          <code>Low curiosity? Never.</code>
+        </p>
         <br>
         <a id="contact"></a>
         <h4><code>// CONTACT.LNK</code></h4>
@@ -248,11 +270,11 @@
 </p>
 
 > [!WARNING]
-> **Caution**
+> **CURRENT WARNING**
 >
-> Code is never finished, it only gets better.
+> `Low battery? Maybe.`
 >
-> What you see here is built with practice, curiosity, and persistence.
+> `Low curiosity? Never.`
 
 <br>
 
@@ -268,5 +290,6 @@
 </p>
 
 <p align="center">
-  <sub><code>© SRINJOYEE.EXE — less content. more personality.</code></sub>
+  <sub><code>Still learning. Still shipping. Still opening new tabs.</code></sub><br>
+  <b>GG, thanks for visiting my little corner of the internet!</b> ♡
 </p>
