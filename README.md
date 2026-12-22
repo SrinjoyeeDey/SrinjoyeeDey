@@ -157,7 +157,7 @@
             <img src="assets/icons-anim/vscode-light.gif" alt="VS Code" title="VS Code" width="84" height="84">
           </picture>
         </p>
-        <sub><code>TOOLS IN MY INVENTORY</code><br>Java, Python, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Git, Docker, AWS and more.</sub>
+        <sub><code>TOOLS IN MY INVENTORY</code><br>Python, Java, JavaScript, TypeScript, C++, React, React Native, Next.js, Node.js, FastAPI, Tailwind CSS, PyTorch, TensorFlow, LangChain, OpenCV, PostgreSQL, MongoDB, Docker, AWS, Google Cloud, Unity, Blender &amp; more.</sub>
       </td>
       <!-- RIGHT COLUMN: Live, automatically updated GitHub stats (theme-aware) -->
       <td align="center" valign="middle">
@@ -231,10 +231,10 @@
 <img src="assets/win95/disk.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>About Me (C:)</b> &nbsp;<sub><code>// ABOUT_THE_PLAYER.TXT</code></sub>
 </summary>
 <p>
-Heyyy! I'm Srinjoyee, a Computer Science undergrad who enjoys building useful things, breaking them occasionally, and figuring out why they broke.
+Heyyy! I'm Srinjoyee — a Computer Science undergrad at <b>Academy of Technology, Hooghly</b> (<code>2024–2028</code> · CGPA <code>8.95/10</code>) who enjoys building useful things, breaking them occasionally, and figuring out why they broke.
 </p>
 <p>
-I like the intersection of <b>software engineering, AI/ML and product building</b>. Give me a problem, a blank VS Code window and a little too much time. I'll probably come back with a prototype.
+I like the intersection of <b>software engineering, AI/ML, GenAI/Agentic AI and product building</b> — and lately exploring <b>Unity &amp; Blender</b> too. Give me a problem, a blank VS Code window and a little too much time. I'll probably come back with a prototype.
 </p>
 </details>
 </td>
@@ -244,11 +244,13 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <a id="projects"></a>
 <details>
 <summary>
-<img src="assets/win95/folder.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>What I'm Up To</b> &nbsp;<sub><code>// WHAT_IM_UP_TO.DIR</code></sub>
+<img src="assets/win95/folder.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>Projects &amp; What I'm Up To</b> &nbsp;<sub><code>// WHAT_IM_UP_TO.DIR</code></sub>
 </summary>
+<p>
+<b>Projects:</b> 1Box · <a href="https://github.com/SrinjoyeeDey/VAni">VAni</a> · <a href="https://github.com/SrinjoyeeDey/Agnivaarak">Agnivaarak</a> · Anchor · Nobodristhi · <a href="https://github.com/SrinjoyeeDey/NexVyapaar">NexVyapaar</a> · <a href="https://github.com/SrinjoyeeDey/Punarchakra">Punarchakra</a>
+</p>
 <ul>
-<li>Building <b>1Box</b>, a smarter way to find and manage emails across inboxes.</li>
-<li>Exploring AI/ML and full-stack engineering.</li>
+<li>Building across AI/ML, full-stack web, Android &amp; 3D game dev.</li>
 <li>Contributing to open source and solving coding problems.</li>
 <li>Organising developer communities and helping fellow builders connect.</li>
 </ul>
@@ -260,14 +262,15 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <a id="achievements"></a>
 <details>
 <summary>
-<img src="assets/win95/folder-achievements.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>Achievements</b> &nbsp;<sub><code>// ACHIEVEMENT_UNLOCKED.LOG</code></sub>
+<img src="assets/win95/folder-achievements.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;<b>Achievements &amp; Roles</b> &nbsp;<sub><code>// ACHIEVEMENT_UNLOCKED.LOG</code></sub>
 </summary>
 <ul>
 <li>🏆 Google Solution Challenge 2026: Top 106 in India with VANI.</li>
-<li>300+ LeetCode problems solved.</li>
-<li>Open source contributor through GSSoC 2X and Hacktoberfest.</li>
-<li>GDG on Campus AOT Organizer and community building.</li>
-<li>First place at Hack Technique and Eureka pitching competition.</li>
+<li>💻 300+ LeetCode problems solved.</li>
+<li>🥇 First place at Hack Technique and Eureka pitching competition.</li>
+<li>🎤 Organizer, GDG on Campus AOT (<code>2026 – Present</code>; Technical Member <code>2025 – 2026</code>).</li>
+<li>🛠️ Technical Team Member, IEI Students' Chapter CSE (SCCSE) — SCCSE Live Portal &amp; Internal Task Manager.</li>
+<li>🌍 Open source contributor through GSSoC 2X and Hacktoberfest.</li>
 </ul>
 </details>
 </td>
@@ -302,13 +305,6 @@ I like the intersection of <b>software engineering, AI/ML and product building</
   <a href="https://x.com/Srinjoyee__bee"><img src="assets/buttons/x.svg" alt="Twitter" height="34" /></a>&nbsp;
   <a href="mailto:deysrinjoyee28@example.com"><img src="assets/buttons/gmail.svg" alt="Gmail" height="34" /></a>
 </p>
-
-> [!WARNING]
-> **CURRENT WARNING**
->
-> `Low battery? Maybe.`
->
-> `Low curiosity? Never.`
 
 <br>
 
