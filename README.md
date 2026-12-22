@@ -208,6 +208,24 @@
   </tbody>
 </table>
 
+<br>
+
+<p align="center">
+  <b>You can Click here</b>
+  <br><br>
+  <a href="https://github.com/SrinjoyeeDey"><img src="assets/buttons/github.svg" alt="GitHub" height="34" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/srinjoyee-dey"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;
+  <a href="https://x.com/Tinnii_dey"><img src="assets/buttons/x.svg" alt="Twitter" height="34" /></a>&nbsp;
+  <a href="mailto:deysrinjoyee28@example.com"><img src="assets/buttons/gmail.svg" alt="Gmail" height="34" /></a>
+</p>
+
+> [!WARNING]
+> **Caution**
+>
+> Code is never finished, it only gets better.
+>
+> What you see here is built with practice, curiosity, and persistence.
+
 <p align="center">
   <sub><code>© SRINJOYEE.EXE — less content. more personality.</code></sub>
 </p>
