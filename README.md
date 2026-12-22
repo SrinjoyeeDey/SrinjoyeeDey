@@ -334,6 +334,7 @@ I like the intersection of <b>software engineering, AI/ML and product building</
 <details>
 <summary><kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd></summary>
 <br>
+<img src="assets/win95/fav-grumpy-v1.gif" alt="Grumpy pouty Srinjoyee" width="104" height="104" />
 <p><code><b>WRONG. Please try again, human.</b></code></p>
 </details>
 </td>
