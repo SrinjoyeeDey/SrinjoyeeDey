@@ -18,7 +18,15 @@
 
 <br>
 
-<!-- Native Retro Computer Introduction Window (adapts to GitHub light & dark themes) -->
+<!-- Welcome Corner + Peeking ASCII Bunny wrapping the SRINJOYEE.EXE 2D Character Window -->
+<p align="center">
+  <b>✧ WELCOME TO MY DIGITAL CORNER ✧</b>
+  <br><br>
+  <img src="https://img.shields.io/badge/Status-Building_1Box-F2D34F?style=flat-square&labelColor=090909" alt="Status: Building 1Box" />
+  <img src="https://img.shields.io/badge/Focus-Full_Stack_%26_AI%2FML-F2D34F?style=flat-square&labelColor=090909" alt="Focus: Full Stack & AI/ML" />
+  <img src="https://img.shields.io/badge/Field-Computer_Science-F2D34F?style=flat-square&labelColor=090909" alt="Field: Computer Science" />
+</p>
+
 <table width="100%">
   <thead>
     <tr>
@@ -27,6 +35,36 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <table align="center">
+          <tr>
+            <td align="left">
+<pre>                        888
+                        888
+               ,d88     88888
+              d88'      88888'
+             (8888\ 88' d888)    Y888P
+              ~8 ~8  88' 888     888'
+          ,d88888    ~~ 888888_8888
+  88888888===,d88P      ~~Y88888'
+888888888888888           '88b
+`8888888888888'            `88
+        88                  88
+       ,aa.       ,aa.      88
+       d88b       d88b      88
+      ,=88        Y88P     Y88b,
+     ,d88P'  aa   `88P      'Y88 ad8888b
+     88P    (8888)           d88 d88Y~"Yb
+     88b                     .d8'd8Y   88
+     "Yb.                    ,=888~d88~88
+,d8888888ba888=,.,.,======.,=888~d88~..88
+88P~~~~~~~~~Y88~~~~~~~~~~~~~~~~~~~~~~~Y88</pre>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
     <tr>
       <!-- LEFT: Native readable introduction -->
       <td valign="middle" width="72%">
@@ -58,6 +96,16 @@
         />
         <br>
         <sub><code>AVATAR.EXE</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="right">
+<pre>                    |\/|
+                    |  |
+                  ,-'--'-,
+                 / ,-''-, \
+                 \_|    |_/
+                   '----'</pre>
       </td>
     </tr>
   </tbody>
