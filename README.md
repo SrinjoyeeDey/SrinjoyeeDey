@@ -7,7 +7,7 @@
 
 <p align="center">
   I write code, build things that sometimes work on the first try (rarely), and turn random ideas into actual projects.<br>
-  <b>Computer Science student | Software Developer | Builder</b>
+  <b>Computer Science student | Aspiring Software Developer | Builder</b>
 </p>
 
 <br>
